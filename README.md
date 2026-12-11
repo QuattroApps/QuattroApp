@@ -1,26 +1,26 @@
 # Quattro VPN
 
-Официальные установочные файлы клиента **Quattro VPN** (версия **0.31.0**).
+Официальные установочные файлы клиента **Quattro VPN** (версия **0.32.0**).
 
 ## Скачать приложение
 
 | Платформа | Прямая ссылка на скачивание | Примечание |
 | --- | --- | --- |
-| **Android** | [**Скачать Quattro VPN для Android (.apk)**](https://github.com/QuattroApps/QuattroApp/releases/download/v0.31.0/Quattro-0.31.0-universal.apk) | 69.0 МБ — Android 7.0 и выше, универсальный установщик для всех устройств |
-| **Windows** | [**Скачать Quattro VPN для Windows (.exe)**](https://github.com/QuattroApps/QuattroApp/releases/download/v0.31.0/Quattro-0.31.0-Setup.exe) | 24.8 МБ — Windows 10 / 11 (64-bit), установка без перезагрузки |
+| **Android** | [**Скачать Quattro VPN для Android (.apk)**](https://github.com/QuattroApps/QuattroApp/releases/download/v0.32.0/Quattro-0.32.0-universal.apk) | 69.1 МБ — Android 7.0 и выше, универсальный установщик для всех устройств |
+| **Windows** | [**Скачать Quattro VPN для Windows (.exe)**](https://github.com/QuattroApps/QuattroApp/releases/download/v0.32.0/Quattro-0.32.0-Setup.exe) | 24.9 МБ — Windows 10 / 11 (64-bit), установка без перезагрузки |
 | **macOS / iOS** | *Скоро* | На финальной стадии подготовки и оформления подписи Apple |
 
 ### Краткая инструкция по установке
 - **Android:** скачайте `.apk`, откройте файл и при запросе системы разрешите установку из браузера / Telegram. При обновлении поверх старой версии удалять приложение не нужно — подписка и избранное сохранятся.
-- **Windows:** скачайте и запустите `Quattro-0.31.0-Setup.exe`. Если появится окно Windows Defender SmartScreen, нажмите **«Подробнее» -> «Выполнить в любом случае»**.
+- **Windows:** скачайте и запустите `Quattro-0.32.0-Setup.exe`. Если появится окно Windows Defender SmartScreen, нажмите **«Подробнее» -> «Выполнить в любом случае»**.
 
 <details>
 <summary>Облегчённые сборки Android по архитектуре и контрольные суммы (SHA-256)</summary>
 
-- **Android ARM64 (`arm64-v8a`, 27.2 МБ — современные смартфоны):** [Quattro-0.31.0-arm64-v8a.apk](https://github.com/QuattroApps/QuattroApp/releases/download/v0.31.0/Quattro-0.31.0-arm64-v8a.apk)
-- **Android ARMv7 (`armeabi-v7a`, 27.6 МБ — старые 32-битные смартфоны):** [Quattro-0.31.0-armeabi-v7a.apk](https://github.com/QuattroApps/QuattroApp/releases/download/v0.31.0/Quattro-0.31.0-armeabi-v7a.apk)
-- **Android x86_64 (`x86_64`, 28.5 МБ — эмуляторы и планшеты):** [Quattro-0.31.0-x86_64.apk](https://github.com/QuattroApps/QuattroApp/releases/download/v0.31.0/Quattro-0.31.0-x86_64.apk)
-- **SHA-256 контрольные суммы:** [SHA256SUMS.txt](https://github.com/QuattroApps/QuattroApp/releases/download/v0.31.0/SHA256SUMS.txt)
+- **Android ARM64 (`arm64-v8a`, 27.3 МБ — современные смартфоны):** [Quattro-0.32.0-arm64-v8a.apk](https://github.com/QuattroApps/QuattroApp/releases/download/v0.32.0/Quattro-0.32.0-arm64-v8a.apk)
+- **Android ARMv7 (`armeabi-v7a`, 27.7 МБ — старые 32-битные смартфоны):** [Quattro-0.32.0-armeabi-v7a.apk](https://github.com/QuattroApps/QuattroApp/releases/download/v0.32.0/Quattro-0.32.0-armeabi-v7a.apk)
+- **Android x86_64 (`x86_64`, 28.5 МБ — эмуляторы и планшеты):** [Quattro-0.32.0-x86_64.apk](https://github.com/QuattroApps/QuattroApp/releases/download/v0.32.0/Quattro-0.32.0-x86_64.apk)
+- **SHA-256 контрольные суммы:** [SHA256SUMS.txt](https://github.com/QuattroApps/QuattroApp/releases/download/v0.32.0/SHA256SUMS.txt)
 
 </details>
 
