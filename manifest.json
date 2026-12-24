@@ -1,0 +1,79 @@
+{
+  "android": {
+    "arm64-v8a": {
+      "sha256": "94171e961e5716138f451a0ea72a863766bd2e9c461913014da5c008468dae29",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/Quattro-0.35.9-arm64-v8a.apk"
+    },
+    "armeabi-v7a": {
+      "sha256": "eaa319547670f14a88563523985c59c49a470e3abc2c0b5ded348f35a725a36c",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/Quattro-0.35.9-armeabi-v7a.apk"
+    },
+    "universal": {
+      "sha256": "dfe599c29dbec7eaca50e546189f094c5bb86a4727892fea3be781cf6cee1e43",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/Quattro-0.35.9-universal.apk"
+    },
+    "x86_64": {
+      "sha256": "643737612b93e0841340de9134c6070ad45c53cb2d95e5c5653811f0ca122416",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/Quattro-0.35.9-x86_64.apk"
+    }
+  },
+  "buildNumber": 126,
+  "changelog": [
+    {
+      "itemsEn": [
+        "Adaptive routing in Auto LTE: LTE Auto, LTE Unlimited, and LTE folder Auto balancers now switch routing and DNS live without reconnecting the tunnel — picking a regular node activates Fast mode (Russian sites direct), while switching to an LTE node immediately activates whitelist mode to save LTE traffic. Route Diagnostics reflects the active mode."
+      ],
+      "itemsRu": [
+        "Адаптивная маршрутизация в «LTE Авто»: балансировщики «LTE Авто», «LTE - Безлимитный» и автовыбор папки LTE теперь автоматически переключают маршрутизацию и DNS на лету без переподключения туннеля — при выборе обычного сервера работает режим «Быстрые» (РФ-сайты напрямую), а при переходе на LTE-узел мгновенно включается режим белого списка (whitelist) для экономии LTE-трафика. Диагностика маршрута также учитывает текущий активный режим."
+      ],
+      "kind": "improved",
+      "titleEn": "Improvements",
+      "titleRu": "Улучшения"
+    },
+    {
+      "itemsEn": [
+        "Accurate Observatory ping (TCP+REALITY, gRPC, Hysteria2, XHTTP): the core now strips cold outer handshake latency even on Connection: close probe endpoints — Auto selection immediately reports true 1x RTT (~60–115 ms instead of 260–1300 ms) without redundant connections or cross-protocol bias.",
+        "Manual Home re-ping on Auto locations: tapping the ping chip while connected to embedded balancers (Auto | Fastest, LTE Auto) now updates the active node's own latency synchronously on both Home badges instead of leaving stale readings or substituting another member's ping."
+      ],
+      "itemsRu": [
+        "Точный пинг в автовыборе (TCP+REALITY, gRPC, Hysteria2, XHTTP): ядро больше не включает холодный хендшейк в замер задержки при закрытии проверочного соединения — автовыбор сразу показывает реальный пинг (~60–115 мс вместо 260–1300 мс), без лишних повторных подключений и без перекоса при сравнении разных протоколов.",
+        "Ручной перепинг на Главной для авто-локаций: нажатие на индикатор пинга при подключении к балансировщикам («Авто | Самый быстрый», «LTE Авто - ...») теперь синхронно обновляет реальную задержку именно активного узла на обеих плашках и не подменяет её пингом другого узла из группы."
+      ],
+      "kind": "fixed",
+      "titleEn": "Fixes",
+      "titleRu": "Исправления"
+    }
+  ],
+  "forceUpdate": false,
+  "linux": {
+    "appimage": {
+      "sha256": "30b5baf6bd7af929dc4b421769053ff8d511b72a9af8206ebf1f3eaf09c2dc9c",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/QuattroVPN-0.35.9-x86_64.AppImage"
+    },
+    "arch": {
+      "sha256": "4a643f1a5f22669e42a00cc64426091b8ec96dccca7ce6a67c999086ac783638",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/quattro-vpn-0.35.9-1-x86_64.pkg.tar.zst"
+    },
+    "deb": {
+      "sha256": "9054e05079ad0259fb80a8606b8bfc5992bbc233037dbca8b8a0cb59ce18d9ca",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/quattro-vpn_0.35.9_amd64.deb"
+    },
+    "rpm": {
+      "sha256": "051234b5a0e5f2f84ceaae0817d50e4ab06c3a3f5f91e7efb69bc1230b52fbe2",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/quattro-vpn-0.35.9-1.x86_64.rpm"
+    },
+    "tarball": {
+      "sha256": "99276c8f27eab1bedd01ed74c763bb00c6e01f8ab69847d0dadf6267aea226b0",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/quattro-vpn-0.35.9-linux-x86_64.tar.gz"
+    }
+  },
+  "releaseNotes": "Quattro VPN 0.35.9:\n• Адаптивная маршрутизация в «LTE Авто»: автоматическое переключение режимов «Быстрые» (РФ напрямую) ↔ белый список (whitelist) на лету без переподключения туннеля.\n• Точный пинг в автовыборе для всех протоколов (TCP+REALITY, gRPC, Hysteria2, XHTTP) — без холодного хендшейка и без перекоса между протоколами.\n• Синхронный ручной перепинг активного узла на Главной для авто-локаций и балансировщиков.",
+  "releaseNotesEn": "Quattro VPN 0.35.9:\n• Live adaptive LTE/Fast routing in Auto LTE balancers without reconnecting the tunnel.\n• Accurate post-handshake Observatory ping across all protocols (TCP+REALITY, gRPC, Hysteria2, XHTTP).\n• Synced manual Home re-ping for embedded Auto balancers.",
+  "signature": "WkzpjqVaC+dpMVOJbZXBwjmo9f9h9FudyFRo+9Rh4BJFZxp8/GBoI3ZHPbJThA0ebA5yvYkRHzGg4axg0+h0Cg==",
+  "signatureAlg": "ed25519",
+  "version": "0.35.9",
+  "windows": {
+    "sha256": "5cc6cd82eb74d1afd832946e8eda14f3e27611dca5e41d6a9b9d82d4ba7daef3",
+    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.9/Quattro-0.35.9-Setup.exe"
+  }
+}
