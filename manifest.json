@@ -1,49 +1,40 @@
 {
   "android": {
     "arm64-v8a": {
-      "sha256": "834df0d8384e9d8e474760c9095590a445a0640b14f0f98d5e451bef323ce4c9",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/Quattro-0.35.10-arm64-v8a.apk"
+      "sha256": "c53edb9f9be0f17c72317b9ff823cdf1b44d086526fd97559ae0221695f557c5",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-arm64-v8a.apk"
     },
     "armeabi-v7a": {
-      "sha256": "b80aabe1daedcb3aa93e4ba7b1dd7d34dfa75b6b7265b42536664d6df99c3755",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/Quattro-0.35.10-armeabi-v7a.apk"
+      "sha256": "9cf1571309158fc5cf12bb26d03c9d46f7ec5fdf43ac76330be611f32afef30d",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-armeabi-v7a.apk"
     },
     "universal": {
-      "sha256": "e33bc0b242045d030a3e483b8a60ae8e34b2d3d549f1f0ec6a3c1c127c898811",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/Quattro-0.35.10-universal.apk"
+      "sha256": "a059f3eee7e7b8359078777beba4a1bd8c5dac4108c706203f76fad3ef4b1183",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-universal.apk"
     },
     "x86_64": {
-      "sha256": "6687664fc64919f84c27890d82acc4d50da2f83e1e527201526a1c2c8beac1c6",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/Quattro-0.35.10-x86_64.apk"
+      "sha256": "535eca69f59c0569d66ad727d5972d688c371dcccd0a86bc2bde73324e7f39ab",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-x86_64.apk"
     }
   },
-  "buildNumber": 127,
+  "buildNumber": 129,
   "changelog": [
     {
       "itemsEn": [
-        "TV remote: update the app on both the phone and the TV. Until the versions match, the remote does not connect. A phone with the old version then says \"Access revoked on TV\".",
-        "\"Share proxy on local network (LAN)\" now needs a login and password, shown next to the address. In the \"Proxy\", \"System proxy\" and \"TUN + proxy\" modes the port has changed too: 16758.",
-        "Background link commands (Tasker, MacroDroid) are off. Turn them on in the Deep Link Map and copy the links again."
+        "Added the new \"Winter Snowfall\" theme and its light counterpart \"Snowy Morning\" under New Year: calm multi-layer snowfall across the whole interface (Home, Servers, Settings), 3D snow caps with subtle icicles on cards, bottom snowdrifts, and a crystalline snowflake VPN button.",
+        "Dynamic Favorites & auto-tag folders: pick country tags (e.g., Finland), source scope (Fast / All / etc.), and exclusions (Without LTE, Without Torrents, Without metered) so newly added matching servers appear automatically on every subscription refresh and feed folder Auto-Failover.",
+        "Server changes history & notifications: after subscription updates the app tracks added and removed servers, sends an optional notification, and lets you inspect the full changelog from Servers and Settings → Updates & Data.",
+        "App update notifications: OS notifications when a new version is released even while minimized to tray (desktop) or closed (Android JobScheduler), a tray menu update item, and direct tap-to-open update dialog (toggleable in Settings → Updates & Data).",
+        "Toggleable LAN Proxy authentication: added a \"LAN Proxy authentication\" switch (on by default) under Settings → Connection → Share proxy on local network (and TV Remote) so Smart TVs, consoles, and devices without proxy login fields can connect without credentials.",
+        "Folder app rules in Routing (Windows / Linux / macOS): you can now pick an entire app or game folder in Routing Profiles → Apps so all executables inside (including versioned Windows app folders) follow the profile automatically."
       ],
       "itemsRu": [
-        "Пульт ТВ: обновите приложение и на телефоне, и на телевизоре. Пока версии разные, пульт не подключится. Телефон со старой версией пишет при этом «Доступ сброшен на ТВ».",
-        "«Доступ к прокси из локальной сети (LAN)» теперь защищён логином и паролем, они показаны рядом с адресом. В режимах «Прокси», «Системный прокси» и «TUN + прокси» изменился и порт: 16758.",
-        "Фоновые команды по ссылкам (Tasker, MacroDroid) выключены. Включите их в «Карте диплинков» и скопируйте ссылки заново."
-      ],
-      "kind": "other",
-      "titleEn": "Important after the update",
-      "titleRu": "Важно после обновления"
-    },
-    {
-      "itemsEn": [
-        "Kill Switch: if the VPN could not reconnect, the app says plainly that traffic is blocked and offers to retry or disconnect. The block can be lifted from the home screen, the tray, the tile, the widget and the TV remote.",
-        "After removing a selector, a rule or a server from a folder you can press Undo, and everything returns to its place.",
-        "Added a \"Tunnel MTU\" setting (1280–1500 bytes) under connection settings to help when sites stall on certain networks or carriers."
-      ],
-      "itemsRu": [
-        "Kill Switch: если VPN не смог переподключиться, приложение прямо пишет «Трафик заблокирован» и предлагает повторить или отключить. Снять блокировку можно с главного экрана, из трея, с плитки, виджета и пульта ТВ.",
-        "После удаления селектора, правила или сервера из папки можно нажать «Отменить», всё вернётся на прежнее место.",
-        "В настройках подключения появилась опция «MTU туннеля» (1280–1500 байт) — помогает, если на отдельных сетях и операторах плохо открываются сайты."
+        "Новая тема «Зимний снегопад» и светлая пара «Снежное утро» в категории «Новый год»: спокойный многослойный снегопад поверх всего интерфейса (главный экран, список серверов, настройки), объёмные снежные шапки с сосульками на карточках, сугробы по нижнему краю и динамическая кнопка-снежинка.",
+        "Динамическое «Избранное» и папки по авто-тегам: задайте страны (например, Финляндия), источник («Быстрые» / «Все» и др.) и исключения («Без LTE», «Без торрентов», «Без лимитных») — новые подходящие серверы будут добавляться автоматически при каждом обновлении подписки и сразу участвовать в «Автовыборе».",
+        "История изменений серверов и уведомления: после обновления подписки приложение показывает, какие серверы добавились или исчезли, отправляет уведомление (можно отключить) и хранит историю в списке серверов и в «Настройки → Обновления и данные».",
+        "Уведомления о доступных обновлениях: системное уведомление при выходе новой версии даже когда приложение свёрнуто в трей (ПК) или закрыто (Android JobScheduler), пункт «Обновление v…» в меню трея и переход прямо к окну обновления по клику (можно отключить в «Настройки → Обновления и данные»).",
+        "Отключаемая авторизация LAN Proxy: в «Настройки → Подключение → Доступ к прокси из локальной сети» и в пульте ТВ появился переключатель «Авторизация LAN Proxy» (по умолчанию включён) — его можно выключить для ТВ, приставок и устройств без ввода логина/пароля прокси.",
+        "Правила по папкам приложений в маршрутизации (Windows / Linux / macOS): в списке приложений профиля маршрутизации теперь можно добавить целую папку с программой или игрой — все исполняемые файлы внутри (включая обновляющиеся подпапки версий на Windows) будут маршрутизироваться автоматически."
       ],
       "kind": "added",
       "titleEn": "New",
@@ -51,16 +42,32 @@
     },
     {
       "itemsEn": [
-        "If a server switch fails, the app tells you whether the previous connection is still active and displays the confirmed mode after a settings rollback.",
-        "The selected server is preserved across temporary subscription omissions, and IP changes are picked up automatically (including in the background on Android).",
-        "Fixed DNS SRV, TXT, MX and PTR lookups in TUN mode (TeamSpeak and game servers), encrypted DNS for direct sites, and IP rules in proxy mode.",
-        "A single broken server no longer breaks Auto or VPN startup; fixed stale status reports, data-reset edge cases, and group ID collisions on rule import."
+        "Fixed the side drawer transparency jump and dropped Frame-1 frosted backdrop capture after fade transitions: Reduced Glass Blur now renders a consistent, legible drawer from the very first open, and cached frosted backdrops retry cleanly after route fade-in.",
+        "Quick template chips in the Proxy Selector editor now toggle off on a second tap, cleanly removing their added entries.",
+        "Non-LTE priority in Folder & Selector Auto: when a folder mixes regular, unlimited LTE, metered 0.1X/0.5X/1X, and XICMP servers, Auto now strictly prefers regular nodes (and automatically promotes back from LTE fallback once regular nodes recover), reserving XICMP strictly as a last resort.",
+        "Windows / Desktop: the search bar now accepts clicks and shows the text cursor across the entire card height and padding, and double-clicking the home split-pane divider reliably centers it at 50/50.",
+        "Windows / Linux: fixed XICMP tunnels (both connections and pings) — the engine now uses raw ICMP sockets on Windows and falls back automatically on strict Linux ping_group_range hosts, binds them to the physical adapter to bypass active TUN routing loops, and works cleanly even when IPv6 is disabled.",
+        "Fixed the dynamic sun button color in Sakura, Wave, and Sunset themes so it matches your chosen Connected Color on the home screen just like in the theme editor preview.",
+        "Opening \"Custom Theme\" no longer resets your chosen Connected Color and Connected Status Color back to defaults.",
+        "Changing the app icon now updates the launch splash screen (including Android 12+ system splash, pre-12 launch screen, Flutter splash, and Recents icon) to match the selected icon and background.",
+        "Android: fixed a false \"Disconnected\" UI reset right after connecting (and inability to turn VPN off in-app) on UNISOC head units and custom Android 12+ ROMs that hide the background service from ActivityManager.",
+        "Windows: Wintun driver failures (0x1C / 0x00000491) and TUN IPv4 address conflicts with another VPN now fail fast instead of hanging for 52 seconds, showing an actionable dialog with a shortcut to Tunnel Mode (System Proxy).",
+        "Windows: eliminated the false Windows Location privacy indicator triggered on app startup, and fixed frosted glass backdrop blur glitches when switching themes.",
+        "Android TV: fixed D-pad focus into Button Studio grids and prevented pressing Back from the theme search bar from exiting the theme menu."
       ],
       "itemsRu": [
-        "Если новый сервер не запустился, приложение сообщает, удалось ли сохранить прежнее подключение. После отката настроек VPN показывает действующий режим.",
-        "Выбранный сервер не теряется при временном исчезновении из подписки, а при смене IP сервера VPN пробует новый адрес (на Android — также в фоне).",
-        "Исправлены DNS-записи SRV, TXT, MX и PTR в режиме TUN (TeamSpeak и игровые серверы), шифрованный DNS для прямых сайтов и правила по IP-адресам в режиме прокси.",
-        "Один негодный сервер больше не мешает «Авто» и запуску VPN; на ПК и Android устранены залипания статуса, сбои при сбросе данных и конфликты ID групп при импорте правил."
+        "Исправлен скачок прозрачности бокового меню и потеря размытия на первом кадре при переходе между экранами: при включённом «Упрощённом размытии» шторка теперь сразу отображается ровно и читаемо, а кэш матового фона надёжно захватывается после анимации открытия.",
+        "В редакторе селектора прокси чипсы «Быстрые шаблоны» теперь снимаются повторным нажатием, аккуратно убирая добавленные домены шаблона.",
+        "Приоритет обычных узлов в «Автовыборе» папок и селекторов: если в папке смешаны обычные, безлимитные LTE, 0.1X/0.5X/1X и XICMP-серверы, клиент теперь всегда отдаёт приоритет обычным серверам (и автоматически возвращается на них с резервного LTE при восстановлении), а XICMP используется только как последний резерв.",
+        "Windows / ПК: строка поиска теперь кликабельна и реагирует на курсор по всей площади карточки (включая вертикальные отступы и иконку поиска), а двойной клик по разделителю панелей на главном экране надёжно возвращает его ровно в центр.",
+        "Windows / Linux: исправлена работа XICMP-туннелей (подключение и пинг) — движок корректно использует raw ICMP-сокеты на Windows и при строгом ping_group_range на Linux, привязывает их к физическому адаптеру в обход активного TUN и не падает при отключённом IPv6.",
+        "Исправлен цвет динамической кнопки-солнца в темах «Сакура», «Волна» и «Закат»: при подключении она теперь окрашивается в выбранный пользователем «Цвет при подключении», точно как в предпросмотре конструктора.",
+        "В конструкторе «Своя тема» больше не сбрасываются выбранные «Цвет при подключении» и «Цвет статуса „Подключено“» при повторном открытии.",
+        "При смене иконки приложения экран запуска (сплэш, включая системный сплэш Android 12+ и карточку в «Недавних») теперь сразу меняется на выбранную иконку и её фон.",
+        "Android: исправлен ложный сброс статуса в «Отключено» сразу после подключения (и невозможность выключить VPN из приложения) на автомагнитолах UNISOC и кастомных прошивках Android 12+, скрывающих фоновый сервис из системного списка.",
+        "Windows: при сбое драйвера Wintun (0x1C / 0x00000491) или конфликте IP-адреса TUN-адаптера с другим VPN приложение больше не зависает на 52 секунды до таймаута, а сразу показывает точную причину и кнопку быстрого перехода в «Режим туннеля» (Системный прокси).",
+        "Windows: устранён ложный значок использования геолокации Windows при запуске приложения, а также исправлено искажение размытия карточек и фона при переключении тем.",
+        "Android TV: исправлена навигация пультом в конструкторе кнопок (фокус корректно попадает в сетки настроек) и поведение кнопки «Назад» из строки поиска темы."
       ],
       "kind": "fixed",
       "titleEn": "Fixes",
@@ -68,81 +75,52 @@
     },
     {
       "itemsEn": [
-        "Added Tunnel mode switching under Connection & Network: TUN or local Proxy (SOCKS5 / HTTP, 127.0.0.1:16757) — runs without a system VPN tunnel or VPN permission and switches live.",
-        "Kill Switch keeps holding the traffic even if the system has unloaded the VPN from memory while it restarts.",
-        "In TUN mode the internal local proxy is protected with a password so other apps cannot reach the network through it.",
-        "Added Wi-Fi Calling bypass for compatible dedicated-UID services, fixed the 4G/LTE indicator next to Wi-Fi, and reduced battery and memory usage on Hysteria2."
+        "Saving a custom theme now switches straight to the \"My\" tab with the connected preview active so your saved theme and colors are immediately visible.",
+        "Removed duplicate ping on the home screen: the active node pill under the VPN button now shows only the active server while the synchronized ping stays in one place on the ping button above the card.",
+        "Home subscription card: replaced the duplicate \"Subscription\" row label with the exact expiration date and time (\"Until 15 January 2027, 22:20\"), and stripped redundant \".0\" decimals from whole traffic gigabytes (\"3550 GB\" instead of \"3550.0 GB\").",
+        "Network diagnostics now explicitly hints when your selected encrypted DNS server stops responding."
       ],
       "itemsRu": [
-        "В «Подключение и сеть» добавлено переключение режима туннеля: TUN или локальный Прокси (SOCKS5 / HTTP, 127.0.0.1:16757) — работает без системного VPN-туннеля и запроса VPN-разрешения, режимы переключаются на лету.",
-        "Kill Switch держит блокировку, даже если система выгрузила VPN из памяти: пока он перезапускается, трафик не уходит напрямую.",
-        "В режиме TUN локальный служебный прокси закрыт паролем: другие приложения не могут выйти через него в сеть.",
-        "Добавлен обход VPN для совместимых служб Wi-Fi Calling, исправлен значок 4G/LTE рядом с Wi-Fi и снижен расход батареи и памяти на Hysteria2."
+        "После сохранения собственной темы хаб оформления сразу открывает вкладку «Мои» с активным превью подключения, чтобы сохранённая тема и её цвета были сразу видны.",
+        "Убрано дублирование пинга на главном экране: в пилюле активного узла под кнопкой VPN отображается только выбранный сервер, а синхронизированный пинг выводится в одном месте — в кнопке над карточкой.",
+        "Карточка подписки на главном экране: вместо дублирующей подписи «Подписка» отображается точное время окончания («До 15 Января 2027, 22:20»), а у целых лимитов трафика убраны лишние десятичные нули («3550 ГБ» вместо «3550.0 ГБ»).",
+        "Диагностика сети теперь отдельно подсказывает, если при включённом «Шифровать DNS» перестал отвечать выбранный зашифрованный DNS-сервер."
       ],
-      "kind": "android",
-      "platform": "android",
-      "titleEn": "Android",
-      "titleRu": "Android"
-    },
-    {
-      "itemsEn": [
-        "Your previous system proxy returns after disconnect; if Kill Switch fails to lift, the app shows the block and lets you retry Disconnect.",
-        "Selectors now support choosing an entire application folder or matching versioned EXE names across updates."
-      ],
-      "itemsRu": [
-        "После отключения VPN возвращается ваш прежний системный прокси; при сбое снятия Kill Switch приложение показывает блокировку и позволяет повторить отключение.",
-        "В селекторах теперь можно выбрать всю папку программы или шаблон для обновляемых EXE с версией в имени."
-      ],
-      "kind": "windows",
-      "platform": "windows",
-      "titleEn": "Windows",
-      "titleRu": "Windows"
-    },
-    {
-      "itemsEn": [
-        "After a sudden power off, the app restores the right DNS and previous system proxy on next launch.",
-        "AppImage now restarts the VPN service after a crash and warns if the system proxy could not be applied (e.g. XFCE and Sway)."
-      ],
-      "itemsRu": [
-        "После внезапного выключения ПК приложение возвращает правильные DNS и системный прокси при следующем запуске.",
-        "В AppImage добавлен автоперезапуск службы VPN после сбоя и предупреждение, если системный прокси не применился (например, на XFCE и Sway)."
-      ],
-      "kind": "linux",
-      "platform": "linux",
-      "titleEn": "Linux",
-      "titleRu": "Linux"
+      "kind": "improved",
+      "titleEn": "Improvements",
+      "titleRu": "Улучшения"
     }
   ],
   "forceUpdate": false,
   "linux": {
     "appimage": {
-      "sha256": "cd1078dfff3c848bbce9f1486fa8371a6bda7adea903168d643c0bd1a06bebd5",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/Quattro-0.35.10-x86_64.AppImage"
+      "sha256": "ffc14b5cb80ce9fdf40dd45feffc9e1f7d415b878deb17f5c91bcf0833216223",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-x86_64.AppImage"
     },
     "arch": {
-      "sha256": "000880f0138f174985e692bb5fd8a11ff053376b99bd1d1cd9a3d872b5ce5777",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/quattro-vpn-0.35.10-1-x86_64.pkg.tar.zst"
+      "sha256": "619b484b99a4e4e1a78d71b71305fdc2fede0786683e175f0284f0feaf1b311a",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/quattro-vpn-0.36.0-1-x86_64.pkg.tar.zst"
     },
     "deb": {
-      "sha256": "82ed18f4ec888165573fe55f31b1c9b7ce3a6881d9a8ccc04b318550edc35876",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/quattro-vpn_0.35.10_amd64.deb"
+      "sha256": "d17ef14be79979b43a35fdf9e9acc7da72a79275dc1bf6a402fc4a6415cfe149",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/quattro-vpn_0.36.0_amd64.deb"
     },
     "rpm": {
-      "sha256": "b2cf499bfc3436987a6c792e5744cdcf1abd662aacb570d07f15760be5f70ea7",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/quattro-vpn-0.35.10-1.x86_64.rpm"
+      "sha256": "5e2684892911a0161ec563552ca17d6ec43e0666274eb06dc8b929614d9e9f26",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/quattro-vpn-0.36.0-1.x86_64.rpm"
     },
     "tarball": {
-      "sha256": "567521a5f188d9148c35a123c5af9e6fb28b8dffece27d2cdfd5e880e56f31bd",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/quattro-vpn-0.35.10-linux-x86_64.tar.gz"
+      "sha256": "e216459035d3c30952d07f6379e7704d48139d224e6092dd3fbe1c956832c144",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/quattro-vpn-0.36.0-linux-x86_64.tar.gz"
     }
   },
-  "releaseNotes": "Quattro VPN 0.35.10:\n• Android: добавлено переключение режима туннеля TUN / Прокси (SOCKS5 / HTTP, 127.0.0.1:16757) на лету без системного VPN-туннеля и запроса VPN-разрешения.\n• Kill Switch: понятный статус блокировки, удержание блокировки на Android после выгрузки процесса и снятие с главного экрана, трея, плитки, виджета и пульта ТВ.\n• Новые опции: настройка «MTU туннеля» (1280–1500), «Отменить» после удаления правил/селекторов/серверов, выбор папок и версионных EXE на Windows, обход Wi-Fi Calling на Android.\n• Безопасность и надёжность: пароль на LAN-прокси (порт 16758 в режимах прокси), шифрование и подпись пульта ТВ (обновите и телефон, и ТВ), починены DNS SRV/TXT/MX/PTR, шифрованный DNS для прямых сайтов и восстановление службы на ПК.",
-  "releaseNotesEn": "Quattro VPN 0.35.10:\n• Android: added live TUN / Proxy (SOCKS5 / HTTP, 127.0.0.1:16757) tunnel mode switching without a system VPN tunnel or VPN permission.\n• Kill Switch: clear traffic-blocked state, leak protection across Android process restarts, and one-tap release from Home, tray, tile, widget and TV remote.\n• New controls: Tunnel MTU (1280–1500), Undo after deleting rules/selectors/servers, folder and versioned EXE selectors on Windows, Android Wi-Fi Calling bypass.\n• Security & reliability: password-protected LAN proxy (port 16758 in proxy modes), signed & encrypted TV remote (update both phone and TV), fixed DNS SRV/TXT/MX/PTR, encrypted DNS for direct sites, and desktop service recovery.",
-  "signature": "E0RiPgOlV16M0+zaxYmxQsCmFK3J4O/Wmt4wJ9yEeYA4JiBPcZ5LOIkGX2JEwJjJEofxkfLykY61o7qjNtqmBA==",
+  "releaseNotes": "Quattro VPN 0.36.0:\n• Новые зимние темы «Зимний снегопад» и «Снежное утро» (категория «Новый год»): спокойный снегопад поверх всего интерфейса, снежные шапки на карточках, сугробы и динамическая кнопка-снежинка.\n• Динамическое «Избранное» и папки по авто-тегам: страны, источник («Быстрые» / «Все») и исключения («Без LTE», «Без торрентов», «Без лимитных») с автообновлением при обновлении подписки.\n• История изменений серверов и уведомления: отслеживание добавленных и удалённых серверов после обновлений подписки.\n• Уведомления о доступных обновлениях: системные уведомления на ПК (включая трей) и Android (даже когда приложение закрыто) с переходом сразу к окну обновления.\n• Отключаемая авторизация LAN Proxy: переключатель «Авторизация LAN Proxy» в «Настройки → Подключение → Доступ к прокси из локальной сети» и в пульте ТВ для устройств без ввода логина и пароля прокси.\n• Правила по папкам приложений в маршрутизации: теперь можно выбрать целую папку с программой или игрой (а на Windows поддерживаются обновляющиеся приложения с подпапками версий).\n• Приоритет обычных узлов в «Автовыборе» папок и селекторов: обычные серверы всегда приоритетнее LTE / 0.1X / XICMP, с автовозвратом при восстановлении.\n• Windows / Linux: исправлена работа XICMP-туннелей (подключение и пинг, raw ICMP + обход активного TUN), устранён ложный значок геолокации Windows при запуске, исправлено размытие интерфейса при смене темы, строка поиска кликабельна по всей карточке и двойной клик по разделителю на главной возвращает его ровно в центр.\n• Карточка подписки на главном экране показывает точную дату и время окончания и целые гигабайты без лишнего «.0», убрано дублирование пинга.\n• Исправлены сплэш-экран при смене иконки, навигация пультом Android TV в конструкторе кнопок и строке поиска, скачок прозрачности бокового меню, цвета динамической кнопки и конструктора тем, UNISOC/Android 12+ статус VPN и быстрая диагностика ошибок Wintun.",
+  "releaseNotesEn": "Quattro VPN 0.36.0:\n• New \"Winter Snowfall\" and \"Snowy Morning\" themes (New Year): calm snowfall across the whole interface, 3D snow caps on cards, snowdrifts, and a crystalline snowflake VPN button.\n• Dynamic Favorites & auto-tag folders: pick country tags, source scope (Fast / All), and exclusions (Without LTE / Torrents / metered) that auto-update on every subscription refresh.\n• Server changes history & notifications: tracks added and removed servers after subscription updates.\n• Update available notifications: OS notifications on desktop (including tray) and Android (even while closed) opening the update dialog directly.\n• Toggleable LAN Proxy authentication: new switch under Settings → Connection → Share proxy on local network (and TV Remote) for Smart TVs, consoles, and devices without proxy login fields.\n• Folder app rules in Routing: you can now route an entire application or game folder (including versioned Windows app folders).\n• Non-LTE priority in Folder & Selector Auto: regular nodes always take precedence over LTE / 0.1X / XICMP, with automatic promotion back on recovery.\n• Windows / Linux: fixed XICMP tunnels (connections and pings, raw ICMP fallback + active TUN bypass), removed false Windows location icon on launch, fixed blur glitch on theme change, full-card search bar click area on desktop, and reliable 50/50 Home divider centering on double-click.\n• Home subscription card shows exact expiration date & time and clean whole GB limits; removed duplicate ping on Home.\n• Fixed app icon splash screen sync, Android TV D-pad navigation in Button Studio and search bar, side drawer blur jump, custom theme & sun button colors, UNISOC/Android 12+ false disconnect, and fast Wintun error reporting.",
+  "signature": "eM8tYOIEbIQH+QOZR1MwNHasFvdmMmWo/aTZPNDxQyuWRQBFbXlS8NqVopGKoafwtf1r/TKgbDZ0XN84mNOiDg==",
   "signatureAlg": "ed25519",
-  "version": "0.35.10",
+  "version": "0.36.0",
   "windows": {
-    "sha256": "d3893d846411f3737d8d6389d60c4e21fb7f7bc34bf665cd0d16cd02c71f462f",
-    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.35.10/Quattro-0.35.10-Setup.exe"
+    "sha256": "07a5eaf3a7b1780ffed1657e1ac6919d0cc1c8edec73ae9677961a1a7da5c163",
+    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-Setup.exe"
   }
 }
