@@ -1,40 +1,34 @@
 {
   "android": {
     "arm64-v8a": {
-      "sha256": "c53edb9f9be0f17c72317b9ff823cdf1b44d086526fd97559ae0221695f557c5",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-arm64-v8a.apk"
+      "sha256": "5b5b97535a47a021305f797f608b57091ebc354c40d480f0432baa44af0a1bbb",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-arm64-v8a.apk"
     },
     "armeabi-v7a": {
-      "sha256": "9cf1571309158fc5cf12bb26d03c9d46f7ec5fdf43ac76330be611f32afef30d",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-armeabi-v7a.apk"
+      "sha256": "ff12612477b3ccc9745c46aa11fa791080f282ba19f7a96e479d83707128582d",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-armeabi-v7a.apk"
     },
     "universal": {
-      "sha256": "a059f3eee7e7b8359078777beba4a1bd8c5dac4108c706203f76fad3ef4b1183",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-universal.apk"
+      "sha256": "527ecf9c016c6a5c5f5317d95aaab2aad3e6e5d4cc21c2ff23d4da7e6a473590",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-universal.apk"
     },
     "x86_64": {
-      "sha256": "535eca69f59c0569d66ad727d5972d688c371dcccd0a86bc2bde73324e7f39ab",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-x86_64.apk"
+      "sha256": "b5a85bbb0e256273c022d96687f3b74f04d703dce38e07bb2cce44335fb33db3",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-x86_64.apk"
     }
   },
-  "buildNumber": 129,
+  "buildNumber": 130,
   "changelog": [
     {
       "itemsEn": [
-        "Added the new \"Winter Snowfall\" theme and its light counterpart \"Snowy Morning\" under New Year: calm multi-layer snowfall across the whole interface (Home, Servers, Settings), 3D snow caps with subtle icicles on cards, bottom snowdrifts, and a crystalline snowflake VPN button.",
-        "Dynamic Favorites & auto-tag folders: pick country tags (e.g., Finland), source scope (Fast / All / etc.), and exclusions (Without LTE, Without Torrents, Without metered) so newly added matching servers appear automatically on every subscription refresh and feed folder Auto-Failover.",
-        "Server changes history & notifications: after subscription updates the app tracks added and removed servers, sends an optional notification, and lets you inspect the full changelog from Servers and Settings → Updates & Data.",
-        "App update notifications: OS notifications when a new version is released even while minimized to tray (desktop) or closed (Android JobScheduler), a tray menu update item, and direct tap-to-open update dialog (toggleable in Settings → Updates & Data).",
-        "Toggleable LAN Proxy authentication: added a \"LAN Proxy authentication\" switch (on by default) under Settings → Connection → Share proxy on local network (and TV Remote) so Smart TVs, consoles, and devices without proxy login fields can connect without credentials.",
-        "Folder app rules in Routing (Windows / Linux / macOS): you can now pick an entire app or game folder in Routing Profiles → Apps so all executables inside (including versioned Windows app folders) follow the profile automatically."
+        "Unified Android TV Remote (in-app and Web): the remote now runs on the real app screens, so every feature (Proxy Selectors, dynamic folders, advanced routing, theme customization, DNS, route diagnostics, and all connection settings) stays automatically in sync.",
+        "Routing rule order & specificity priority: custom routing rules can now be reordered manually (drag or buttons), and a more specific rule for an individual app or executable automatically takes precedence over a broader parent folder rule.",
+        "Bit-based speed display: Android notification shade, live preview, and traffic stats now show throughput in bps, Kbps, Mbps, and Gbps instead of bytes/s (transferred volume remains in B/KB/MB/GB)."
       ],
       "itemsRu": [
-        "Новая тема «Зимний снегопад» и светлая пара «Снежное утро» в категории «Новый год»: спокойный многослойный снегопад поверх всего интерфейса (главный экран, список серверов, настройки), объёмные снежные шапки с сосульками на карточках, сугробы по нижнему краю и динамическая кнопка-снежинка.",
-        "Динамическое «Избранное» и папки по авто-тегам: задайте страны (например, Финляндия), источник («Быстрые» / «Все» и др.) и исключения («Без LTE», «Без торрентов», «Без лимитных») — новые подходящие серверы будут добавляться автоматически при каждом обновлении подписки и сразу участвовать в «Автовыборе».",
-        "История изменений серверов и уведомления: после обновления подписки приложение показывает, какие серверы добавились или исчезли, отправляет уведомление (можно отключить) и хранит историю в списке серверов и в «Настройки → Обновления и данные».",
-        "Уведомления о доступных обновлениях: системное уведомление при выходе новой версии даже когда приложение свёрнуто в трей (ПК) или закрыто (Android JobScheduler), пункт «Обновление v…» в меню трея и переход прямо к окну обновления по клику (можно отключить в «Настройки → Обновления и данные»).",
-        "Отключаемая авторизация LAN Proxy: в «Настройки → Подключение → Доступ к прокси из локальной сети» и в пульте ТВ появился переключатель «Авторизация LAN Proxy» (по умолчанию включён) — его можно выключить для ТВ, приставок и устройств без ввода логина/пароля прокси.",
-        "Правила по папкам приложений в маршрутизации (Windows / Linux / macOS): в списке приложений профиля маршрутизации теперь можно добавить целую папку с программой или игрой — все исполняемые файлы внутри (включая обновляющиеся подпапки версий на Windows) будут маршрутизироваться автоматически."
+        "Единый пульт управления Android TV (в приложении и вебе): пульт переведён на основные экраны приложения — все новые функции (селекторы, динамические папки, расширенная маршрутизация, кастомизация тем, DNS, диагностика и настройки подключения) теперь доступны на пульте автоматически.",
+        "Приоритет и порядок правил маршрутизации: порядок пользовательских правил теперь можно менять вручную (перетаскиванием и кнопками), а более конкретное правило для отдельного приложения или .exe автоматически имеет приоритет над общим правилом для родительской папки.",
+        "Скорость в битах в секунду: в шторке уведомлений Android, предпросмотре и статистике скорость теперь отображается в бит/с, Кбит/с, Мбит/с и Гбит/с вместо байт/с (объём трафика по-прежнему показывается в Б/КБ/МБ/ГБ)."
       ],
       "kind": "added",
       "titleEn": "New",
@@ -42,85 +36,65 @@
     },
     {
       "itemsEn": [
-        "Fixed the side drawer transparency jump and dropped Frame-1 frosted backdrop capture after fade transitions: Reduced Glass Blur now renders a consistent, legible drawer from the very first open, and cached frosted backdrops retry cleanly after route fade-in.",
-        "Quick template chips in the Proxy Selector editor now toggle off on a second tap, cleanly removing their added entries.",
-        "Non-LTE priority in Folder & Selector Auto: when a folder mixes regular, unlimited LTE, metered 0.1X/0.5X/1X, and XICMP servers, Auto now strictly prefers regular nodes (and automatically promotes back from LTE fallback once regular nodes recover), reserving XICMP strictly as a last resort.",
-        "Windows / Desktop: the search bar now accepts clicks and shows the text cursor across the entire card height and padding, and double-clicking the home split-pane divider reliably centers it at 50/50.",
-        "Windows / Linux: fixed XICMP tunnels (both connections and pings) — the engine now uses raw ICMP sockets on Windows and falls back automatically on strict Linux ping_group_range hosts, binds them to the physical adapter to bypass active TUN routing loops, and works cleanly even when IPv6 is disabled.",
-        "Fixed the dynamic sun button color in Sakura, Wave, and Sunset themes so it matches your chosen Connected Color on the home screen just like in the theme editor preview.",
-        "Opening \"Custom Theme\" no longer resets your chosen Connected Color and Connected Status Color back to defaults.",
-        "Changing the app icon now updates the launch splash screen (including Android 12+ system splash, pre-12 launch screen, Flutter splash, and Recents icon) to match the selected icon and background.",
-        "Android: fixed a false \"Disconnected\" UI reset right after connecting (and inability to turn VPN off in-app) on UNISOC head units and custom Android 12+ ROMs that hide the background service from ActivityManager.",
-        "Windows: Wintun driver failures (0x1C / 0x00000491) and TUN IPv4 address conflicts with another VPN now fail fast instead of hanging for 52 seconds, showing an actionable dialog with a shortcut to Tunnel Mode (System Proxy).",
-        "Windows: eliminated the false Windows Location privacy indicator triggered on app startup, and fixed frosted glass backdrop blur glitches when switching themes.",
-        "Android TV: fixed D-pad focus into Button Studio grids and prevented pressing Back from the theme search bar from exiting the theme menu."
+        "XICMP client optimization: increased OS socket buffers, enabled Don't Fragment (DF), and eliminated hot-path heap allocations and lock contention to lower CPU and memory usage."
       ],
       "itemsRu": [
-        "Исправлен скачок прозрачности бокового меню и потеря размытия на первом кадре при переходе между экранами: при включённом «Упрощённом размытии» шторка теперь сразу отображается ровно и читаемо, а кэш матового фона надёжно захватывается после анимации открытия.",
-        "В редакторе селектора прокси чипсы «Быстрые шаблоны» теперь снимаются повторным нажатием, аккуратно убирая добавленные домены шаблона.",
-        "Приоритет обычных узлов в «Автовыборе» папок и селекторов: если в папке смешаны обычные, безлимитные LTE, 0.1X/0.5X/1X и XICMP-серверы, клиент теперь всегда отдаёт приоритет обычным серверам (и автоматически возвращается на них с резервного LTE при восстановлении), а XICMP используется только как последний резерв.",
-        "Windows / ПК: строка поиска теперь кликабельна и реагирует на курсор по всей площади карточки (включая вертикальные отступы и иконку поиска), а двойной клик по разделителю панелей на главном экране надёжно возвращает его ровно в центр.",
-        "Windows / Linux: исправлена работа XICMP-туннелей (подключение и пинг) — движок корректно использует raw ICMP-сокеты на Windows и при строгом ping_group_range на Linux, привязывает их к физическому адаптеру в обход активного TUN и не падает при отключённом IPv6.",
-        "Исправлен цвет динамической кнопки-солнца в темах «Сакура», «Волна» и «Закат»: при подключении она теперь окрашивается в выбранный пользователем «Цвет при подключении», точно как в предпросмотре конструктора.",
-        "В конструкторе «Своя тема» больше не сбрасываются выбранные «Цвет при подключении» и «Цвет статуса „Подключено“» при повторном открытии.",
-        "При смене иконки приложения экран запуска (сплэш, включая системный сплэш Android 12+ и карточку в «Недавних») теперь сразу меняется на выбранную иконку и её фон.",
-        "Android: исправлен ложный сброс статуса в «Отключено» сразу после подключения (и невозможность выключить VPN из приложения) на автомагнитолах UNISOC и кастомных прошивках Android 12+, скрывающих фоновый сервис из системного списка.",
-        "Windows: при сбое драйвера Wintun (0x1C / 0x00000491) или конфликте IP-адреса TUN-адаптера с другим VPN приложение больше не зависает на 52 секунды до таймаута, а сразу показывает точную причину и кнопку быстрого перехода в «Режим туннеля» (Системный прокси).",
-        "Windows: устранён ложный значок использования геолокации Windows при запуске приложения, а также исправлено искажение размытия карточек и фона при переключении тем.",
-        "Android TV: исправлена навигация пультом в конструкторе кнопок (фокус корректно попадает в сетки настроек) и поведение кнопки «Назад» из строки поиска темы."
-      ],
-      "kind": "fixed",
-      "titleEn": "Fixes",
-      "titleRu": "Исправления"
-    },
-    {
-      "itemsEn": [
-        "Saving a custom theme now switches straight to the \"My\" tab with the connected preview active so your saved theme and colors are immediately visible.",
-        "Removed duplicate ping on the home screen: the active node pill under the VPN button now shows only the active server while the synchronized ping stays in one place on the ping button above the card.",
-        "Home subscription card: replaced the duplicate \"Subscription\" row label with the exact expiration date and time (\"Until 15 January 2027, 22:20\"), and stripped redundant \".0\" decimals from whole traffic gigabytes (\"3550 GB\" instead of \"3550.0 GB\").",
-        "Network diagnostics now explicitly hints when your selected encrypted DNS server stops responding."
-      ],
-      "itemsRu": [
-        "После сохранения собственной темы хаб оформления сразу открывает вкладку «Мои» с активным превью подключения, чтобы сохранённая тема и её цвета были сразу видны.",
-        "Убрано дублирование пинга на главном экране: в пилюле активного узла под кнопкой VPN отображается только выбранный сервер, а синхронизированный пинг выводится в одном месте — в кнопке над карточкой.",
-        "Карточка подписки на главном экране: вместо дублирующей подписи «Подписка» отображается точное время окончания («До 15 Января 2027, 22:20»), а у целых лимитов трафика убраны лишние десятичные нули («3550 ГБ» вместо «3550.0 ГБ»).",
-        "Диагностика сети теперь отдельно подсказывает, если при включённом «Шифровать DNS» перестал отвечать выбранный зашифрованный DNS-сервер."
+        "Оптимизация клиента XICMP: увеличены буферы сокетов ОС, включён запрет фрагментации пакетов (DF), убраны лишние выделения памяти и блокировки на горячем пути — снижена нагрузка на CPU и память."
       ],
       "kind": "improved",
       "titleEn": "Improvements",
       "titleRu": "Улучшения"
+    },
+    {
+      "itemsEn": [
+        "Folder vs. selector routing: fixed a conflict where a parent folder direct exclusion shadowed an app assigned to a dedicated Proxy Selector.",
+        "Backups & LAN Proxy security: restoring a legacy backup created before toggleable LAN Proxy authentication now safely enforces password auth instead of exposing an unauthenticated 0.0.0.0 proxy.",
+        "Windows installer: added fallback MSI staging under C:\\Windows\\Temp when C:\\ProgramData ACLs or antivirus rules block staging, plus detailed bootstrapper failure diagnostics in the install log.",
+        "Linux (Fedora Kinoite / Bazzite / SELinux Enforcing): moved the quattro-tunnel system daemon to /usr/libexec/quattro-vpn/quattro-tunnel to fix systemd startup failures (status=203/EXEC) under strict SELinux.",
+        "Linux (Wayland / Hyprland / Omarchy / autostart): fixed backend selection when GDK_BACKEND=wayland,x11,* is set (restoring XWayland/X11 tray stability) and hardened --minimized login autostart to wait for StatusNotifierWatcher and Secret Service so the app stays stable when hidden and keeps saved credentials after reboot."
+      ],
+      "itemsRu": [
+        "Маршрутизация папок и селекторов: исправлен конфликт, при котором исключение папки (direct) перехватывало трафик приложения, назначенного на отдельный селектор.",
+        "Резервные копии и LAN Proxy: при восстановлении старого бэкапа (созданного до появления отключаемой авторизации LAN Proxy) авторизация по паролю теперь гарантированно остаётся включённой и не открывает прокси без пароля.",
+        "Windows (установщик): добавлен резервный каталог распаковки MSI (C:\\Windows\\Temp) на случай повреждённых прав доступа или блокировки антивирусом в ProgramData, а также запись подробного диагностического лога при ошибках на этапе подготовки установки.",
+        "Linux (Fedora Kinoite / Bazzite / SELinux Enforcing): системный демон quattro-tunnel перенесён в /usr/libexec/quattro-vpn/quattro-tunnel — устранена ошибка запуска службы (status=203/EXEC) со строгим SELinux.",
+        "Linux (Wayland / Hyprland / Omarchy / автозапуск): исправлен выбор бэкенда при GDK_BACKEND=wayland,x11,* (восстановлена корректная работа трея через XWayland/X11) и доработан автозапуск в свёрнутом виде (--minimized) — приложение теперь дожидается инициализации StatusNotifierWatcher и системного хранилища ключей (Secret Service), не падает при скрытии окна и не теряет сохранённые данные после перезагрузки."
+      ],
+      "kind": "fixed",
+      "titleEn": "Fixes",
+      "titleRu": "Исправления"
     }
   ],
   "forceUpdate": false,
   "linux": {
     "appimage": {
-      "sha256": "ffc14b5cb80ce9fdf40dd45feffc9e1f7d415b878deb17f5c91bcf0833216223",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-x86_64.AppImage"
+      "sha256": "11926d2ca739dac5b1f37075b85da0f7976560151f152cec6bd4ac34e4cba48e",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-x86_64.AppImage"
     },
     "arch": {
-      "sha256": "619b484b99a4e4e1a78d71b71305fdc2fede0786683e175f0284f0feaf1b311a",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/quattro-vpn-0.36.0-1-x86_64.pkg.tar.zst"
+      "sha256": "c1728f3d3f49d4f8d93b6c723db45ad3140acb371bc48057d6186ddcc66d6727",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/quattro-vpn-0.36.1-1-x86_64.pkg.tar.zst"
     },
     "deb": {
-      "sha256": "d17ef14be79979b43a35fdf9e9acc7da72a79275dc1bf6a402fc4a6415cfe149",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/quattro-vpn_0.36.0_amd64.deb"
+      "sha256": "ab3e1acd3964f84163e6d71b87329ff324d76aa5485d87156f7dab3a00b400e8",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/quattro-vpn_0.36.1_amd64.deb"
     },
     "rpm": {
-      "sha256": "5e2684892911a0161ec563552ca17d6ec43e0666274eb06dc8b929614d9e9f26",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/quattro-vpn-0.36.0-1.x86_64.rpm"
+      "sha256": "6c0275ee7d0b1e28578d7f3e5ec0d31db4afe67d195655a8b80f1a6570eb45a6",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/quattro-vpn-0.36.1-1.x86_64.rpm"
     },
     "tarball": {
-      "sha256": "e216459035d3c30952d07f6379e7704d48139d224e6092dd3fbe1c956832c144",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/quattro-vpn-0.36.0-linux-x86_64.tar.gz"
+      "sha256": "47a15c41a68b3d9810dc9539c2f788e05ba2a7b4abbe97d85867b600f4f1d3cd",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/quattro-vpn-0.36.1-linux-x86_64.tar.gz"
     }
   },
-  "releaseNotes": "Quattro VPN 0.36.0:\n• Новые зимние темы «Зимний снегопад» и «Снежное утро» (категория «Новый год»): спокойный снегопад поверх всего интерфейса, снежные шапки на карточках, сугробы и динамическая кнопка-снежинка.\n• Динамическое «Избранное» и папки по авто-тегам: страны, источник («Быстрые» / «Все») и исключения («Без LTE», «Без торрентов», «Без лимитных») с автообновлением при обновлении подписки.\n• История изменений серверов и уведомления: отслеживание добавленных и удалённых серверов после обновлений подписки.\n• Уведомления о доступных обновлениях: системные уведомления на ПК (включая трей) и Android (даже когда приложение закрыто) с переходом сразу к окну обновления.\n• Отключаемая авторизация LAN Proxy: переключатель «Авторизация LAN Proxy» в «Настройки → Подключение → Доступ к прокси из локальной сети» и в пульте ТВ для устройств без ввода логина и пароля прокси.\n• Правила по папкам приложений в маршрутизации: теперь можно выбрать целую папку с программой или игрой (а на Windows поддерживаются обновляющиеся приложения с подпапками версий).\n• Приоритет обычных узлов в «Автовыборе» папок и селекторов: обычные серверы всегда приоритетнее LTE / 0.1X / XICMP, с автовозвратом при восстановлении.\n• Windows / Linux: исправлена работа XICMP-туннелей (подключение и пинг, raw ICMP + обход активного TUN), устранён ложный значок геолокации Windows при запуске, исправлено размытие интерфейса при смене темы, строка поиска кликабельна по всей карточке и двойной клик по разделителю на главной возвращает его ровно в центр.\n• Карточка подписки на главном экране показывает точную дату и время окончания и целые гигабайты без лишнего «.0», убрано дублирование пинга.\n• Исправлены сплэш-экран при смене иконки, навигация пультом Android TV в конструкторе кнопок и строке поиска, скачок прозрачности бокового меню, цвета динамической кнопки и конструктора тем, UNISOC/Android 12+ статус VPN и быстрая диагностика ошибок Wintun.",
-  "releaseNotesEn": "Quattro VPN 0.36.0:\n• New \"Winter Snowfall\" and \"Snowy Morning\" themes (New Year): calm snowfall across the whole interface, 3D snow caps on cards, snowdrifts, and a crystalline snowflake VPN button.\n• Dynamic Favorites & auto-tag folders: pick country tags, source scope (Fast / All), and exclusions (Without LTE / Torrents / metered) that auto-update on every subscription refresh.\n• Server changes history & notifications: tracks added and removed servers after subscription updates.\n• Update available notifications: OS notifications on desktop (including tray) and Android (even while closed) opening the update dialog directly.\n• Toggleable LAN Proxy authentication: new switch under Settings → Connection → Share proxy on local network (and TV Remote) for Smart TVs, consoles, and devices without proxy login fields.\n• Folder app rules in Routing: you can now route an entire application or game folder (including versioned Windows app folders).\n• Non-LTE priority in Folder & Selector Auto: regular nodes always take precedence over LTE / 0.1X / XICMP, with automatic promotion back on recovery.\n• Windows / Linux: fixed XICMP tunnels (connections and pings, raw ICMP fallback + active TUN bypass), removed false Windows location icon on launch, fixed blur glitch on theme change, full-card search bar click area on desktop, and reliable 50/50 Home divider centering on double-click.\n• Home subscription card shows exact expiration date & time and clean whole GB limits; removed duplicate ping on Home.\n• Fixed app icon splash screen sync, Android TV D-pad navigation in Button Studio and search bar, side drawer blur jump, custom theme & sun button colors, UNISOC/Android 12+ false disconnect, and fast Wintun error reporting.",
-  "signature": "eM8tYOIEbIQH+QOZR1MwNHasFvdmMmWo/aTZPNDxQyuWRQBFbXlS8NqVopGKoafwtf1r/TKgbDZ0XN84mNOiDg==",
+  "releaseNotes": "Quattro VPN 0.36.1:\n• Единый пульт управления Android TV (в приложении и вебе): пульт переведён на основные экраны приложения — все новые функции (селекторы, динамические папки, расширенная маршрутизация, кастомизация тем, DNS, диагностика и настройки подключения) теперь доступны на пульте автоматически.\n• Приоритет и порядок правил маршрутизации: порядок пользовательских правил теперь можно менять вручную (перетаскиванием и кнопками), а более конкретное правило для отдельного приложения или .exe автоматически имеет приоритет над общим правилом для родительской папки.\n• Скорость в битах в секунду: в шторке уведомлений Android, предпросмотре и статистике скорость теперь отображается в бит/с, Кбит/с, Мбит/с и Гбит/с вместо байт/с (объём трафика по-прежнему показывается в Б/КБ/МБ/ГБ).\n• Оптимизация клиента XICMP: увеличены буферы сокетов ОС, включён запрет фрагментации пакетов (DF), убраны лишние выделения памяти и блокировки на горячем пути — снижена нагрузка на CPU и память.\n• Исправлен конфликт маршрутизации папок и селекторов, а также защищено восстановление старых резервных копий LAN Proxy (авторизация по паролю сохраняется включённой).\n• Windows (установщик): добавлен резервный каталог распаковки MSI (C:\\Windows\\Temp) и подробный лог ошибок на этапе подготовки установки.\n• Linux (Fedora Kinoite / Bazzite / SELinux Enforcing): системный демон quattro-tunnel перенесён в /usr/libexec/quattro-vpn/quattro-tunnel — устранена ошибка запуска службы (status=203/EXEC).\n• Linux (Wayland / Hyprland / Omarchy / автозапуск): исправлен выбор бэкенда при GDK_BACKEND=wayland,x11,* (стабильный трей через XWayland/X11) и доработан автозапуск в свёрнутом виде (--minimized) с ожиданием StatusNotifierWatcher и Secret Service.",
+  "releaseNotesEn": "Quattro VPN 0.36.1:\n• Unified Android TV Remote (in-app and Web): the remote now runs on the real app screens, so every feature (Proxy Selectors, dynamic folders, advanced routing, theme customization, DNS, route diagnostics, and all connection settings) stays automatically in sync.\n• Routing rule order & specificity priority: custom routing rules can now be reordered manually (drag or buttons), and a more specific rule for an individual app or executable automatically takes precedence over a broader parent folder rule.\n• Bit-based speed display: Android notification shade, live preview, and traffic stats now show throughput in bps, Kbps, Mbps, and Gbps instead of bytes/s (transferred volume remains in B/KB/MB/GB).\n• XICMP client optimization: increased OS socket buffers, enabled Don't Fragment (DF), and eliminated hot-path heap allocations and lock contention to lower CPU and memory usage.\n• Fixed folder vs. selector routing conflicts and hardened legacy LAN Proxy backup restores so password authentication stays safely enabled.\n• Windows installer: added fallback MSI staging under C:\\Windows\\Temp and detailed bootstrapper failure diagnostics.\n• Linux (Fedora Kinoite / Bazzite / SELinux Enforcing): moved the quattro-tunnel system daemon to /usr/libexec/quattro-vpn/quattro-tunnel to fix systemd startup failures (status=203/EXEC).\n• Linux (Wayland / Hyprland / Omarchy / autostart): fixed backend selection when GDK_BACKEND=wayland,x11,* is set (restoring XWayland/X11 tray stability) and hardened --minimized login autostart to wait for StatusNotifierWatcher and Secret Service.",
+  "signature": "284nUnJrvyTnh6+1+qZB9WC/jfmH1nTISIpduCt/aRf5XVdtOoqYYdlIcRnVxaEEzoI1w9np1vdOUigGqms+DA==",
   "signatureAlg": "ed25519",
-  "version": "0.36.0",
+  "version": "0.36.1",
   "windows": {
-    "sha256": "07a5eaf3a7b1780ffed1657e1ac6919d0cc1c8edec73ae9677961a1a7da5c163",
-    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.0/Quattro-0.36.0-Setup.exe"
+    "sha256": "505c760200ab8c35aceed67ef6a8580f3def53e77096fca3b9df5830ce68d5d2",
+    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-Setup.exe"
   }
 }
