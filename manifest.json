@@ -1,45 +1,34 @@
 {
   "android": {
     "arm64-v8a": {
-      "sha256": "5b5b97535a47a021305f797f608b57091ebc354c40d480f0432baa44af0a1bbb",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-arm64-v8a.apk"
+      "sha256": "fc40e2d6834a44fdb1ec44ca6733da06e6fb17eb4e9d49f3c9a13af7bd564ac2",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-arm64-v8a.apk"
     },
     "armeabi-v7a": {
-      "sha256": "ff12612477b3ccc9745c46aa11fa791080f282ba19f7a96e479d83707128582d",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-armeabi-v7a.apk"
+      "sha256": "4830f79ab11a77906baf05a428317cc6cd7a7208bc5ecd8a5f35e085ea8fe991",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-armeabi-v7a.apk"
     },
     "universal": {
-      "sha256": "527ecf9c016c6a5c5f5317d95aaab2aad3e6e5d4cc21c2ff23d4da7e6a473590",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-universal.apk"
+      "sha256": "c4468d84b0e89e59b7cb7618d151aea450d9268895ad536470d8ab64dd943bfb",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-universal.apk"
     },
     "x86_64": {
-      "sha256": "b5a85bbb0e256273c022d96687f3b74f04d703dce38e07bb2cce44335fb33db3",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-x86_64.apk"
+      "sha256": "ef9649f7ebf6230684420f0ba498f329271c059d7623808d5edc4c86fc0c0678",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-x86_64.apk"
     }
   },
-  "buildNumber": 130,
+  "buildNumber": 131,
   "changelog": [
     {
       "itemsEn": [
-        "Unified Android TV Remote (in-app and Web): the remote now runs on the real app screens, so every feature (Proxy Selectors, dynamic folders, advanced routing, theme customization, DNS, route diagnostics, and all connection settings) stays automatically in sync.",
-        "Routing rule order & specificity priority: custom routing rules can now be reordered manually (drag or buttons), and a more specific rule for an individual app or executable automatically takes precedence over a broader parent folder rule.",
-        "Bit-based speed display: Android notification shade, live preview, and traffic stats now show throughput in bps, Kbps, Mbps, and Gbps instead of bytes/s (transferred volume remains in B/KB/MB/GB)."
+        "New locations banner after subscription refresh: now supports horizontal swipe-to-dismiss with smooth collapse and entrance animations.",
+        "New-location system notifications are now off by default across mobile and desktop (you can still enable them anytime in Server Changes History).",
+        "Search bar (including Liquid Glass style): full vertical hit area, double-click in empty space selects the word, triple-click selects the entire query, and drag-selecting text no longer stretches or shifts the glass pill."
       ],
       "itemsRu": [
-        "Единый пульт управления Android TV (в приложении и вебе): пульт переведён на основные экраны приложения — все новые функции (селекторы, динамические папки, расширенная маршрутизация, кастомизация тем, DNS, диагностика и настройки подключения) теперь доступны на пульте автоматически.",
-        "Приоритет и порядок правил маршрутизации: порядок пользовательских правил теперь можно менять вручную (перетаскиванием и кнопками), а более конкретное правило для отдельного приложения или .exe автоматически имеет приоритет над общим правилом для родительской папки.",
-        "Скорость в битах в секунду: в шторке уведомлений Android, предпросмотре и статистике скорость теперь отображается в бит/с, Кбит/с, Мбит/с и Гбит/с вместо байт/с (объём трафика по-прежнему показывается в Б/КБ/МБ/ГБ)."
-      ],
-      "kind": "added",
-      "titleEn": "New",
-      "titleRu": "Новое"
-    },
-    {
-      "itemsEn": [
-        "XICMP client optimization: increased OS socket buffers, enabled Don't Fragment (DF), and eliminated hot-path heap allocations and lock contention to lower CPU and memory usage."
-      ],
-      "itemsRu": [
-        "Оптимизация клиента XICMP: увеличены буферы сокетов ОС, включён запрет фрагментации пакетов (DF), убраны лишние выделения памяти и блокировки на горячем пути — снижена нагрузка на CPU и память."
+        "Карточка новых локаций после обновления подписки: теперь её можно закрыть свайпом в сторону, а само закрытие и появление стали плавными.",
+        "Уведомления о новых локациях в шторке и на десктопе теперь отключены по умолчанию (при желании их можно включить в истории изменений серверов).",
+        "Поле поиска (включая стиль «Жидкое стекло»): кликабельна вся высота карточки, двойной клик по пустой области выделяет слово, тройной — весь запрос, а выделение текста перетягиванием больше не тянет и не смещает саму карточку."
       ],
       "kind": "improved",
       "titleEn": "Improvements",
@@ -47,18 +36,14 @@
     },
     {
       "itemsEn": [
-        "Folder vs. selector routing: fixed a conflict where a parent folder direct exclusion shadowed an app assigned to a dedicated Proxy Selector.",
-        "Backups & LAN Proxy security: restoring a legacy backup created before toggleable LAN Proxy authentication now safely enforces password auth instead of exposing an unauthenticated 0.0.0.0 proxy.",
-        "Windows installer: added fallback MSI staging under C:\\Windows\\Temp when C:\\ProgramData ACLs or antivirus rules block staging, plus detailed bootstrapper failure diagnostics in the install log.",
-        "Linux (Fedora Kinoite / Bazzite / SELinux Enforcing): moved the quattro-tunnel system daemon to /usr/libexec/quattro-vpn/quattro-tunnel to fix systemd startup failures (status=203/EXEC) under strict SELinux.",
-        "Linux (Wayland / Hyprland / Omarchy / autostart): fixed backend selection when GDK_BACKEND=wayland,x11,* is set (restoring XWayland/X11 tray stability) and hardened --minimized login autostart to wait for StatusNotifierWatcher and Secret Service so the app stays stable when hidden and keeps saved credentials after reboot."
+        "Split Tunneling (apps): toggling multiple apps in a row no longer rebuilds the VPN tunnel on every tap — changes are applied in a single consolidated reload when leaving the screen or switching apps.",
+        "Connection settings: fixed Kill Switch and LAN Proxy switches visually resetting on re-entering the section, and fixed narrow-screen overflow on Backup Export/Import buttons.",
+        "Route diagnostics: pure TUN mode now accurately reports that the local proxy is unused instead of misleadingly showing \"VPN off\"."
       ],
       "itemsRu": [
-        "Маршрутизация папок и селекторов: исправлен конфликт, при котором исключение папки (direct) перехватывало трафик приложения, назначенного на отдельный селектор.",
-        "Резервные копии и LAN Proxy: при восстановлении старого бэкапа (созданного до появления отключаемой авторизации LAN Proxy) авторизация по паролю теперь гарантированно остаётся включённой и не открывает прокси без пароля.",
-        "Windows (установщик): добавлен резервный каталог распаковки MSI (C:\\Windows\\Temp) на случай повреждённых прав доступа или блокировки антивирусом в ProgramData, а также запись подробного диагностического лога при ошибках на этапе подготовки установки.",
-        "Linux (Fedora Kinoite / Bazzite / SELinux Enforcing): системный демон quattro-tunnel перенесён в /usr/libexec/quattro-vpn/quattro-tunnel — устранена ошибка запуска службы (status=203/EXEC) со строгим SELinux.",
-        "Linux (Wayland / Hyprland / Omarchy / автозапуск): исправлен выбор бэкенда при GDK_BACKEND=wayland,x11,* (восстановлена корректная работа трея через XWayland/X11) и доработан автозапуск в свёрнутом виде (--minimized) — приложение теперь дожидается инициализации StatusNotifierWatcher и системного хранилища ключей (Secret Service), не падает при скрытии окна и не теряет сохранённые данные после перезагрузки."
+        "Раздельное туннелирование (приложения): выбор нескольких приложений подряд больше не перезапускает VPN-туннель на каждое нажатие — все изменения применяются одним обновлением при выходе с экрана или переключении приложения.",
+        "Настройки подключения: исправлено визуальное сбрасывание переключателя Kill Switch и состояния LAN Proxy при повторном входе в раздел, а также поправлена вёрстка кнопок экспорта и импорта резервной копии на узких экранах.",
+        "Диагностика маршрутизации: в режиме TUN теперь корректно отображается, что локальный прокси не используется (вместо ошибочного «VPN выключен»)."
       ],
       "kind": "fixed",
       "titleEn": "Fixes",
@@ -68,33 +53,33 @@
   "forceUpdate": false,
   "linux": {
     "appimage": {
-      "sha256": "11926d2ca739dac5b1f37075b85da0f7976560151f152cec6bd4ac34e4cba48e",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-x86_64.AppImage"
+      "sha256": "c3148d3d008f003a26ad09b6c4694a932f8faa0de6e8e88171cf26aedde58cf2",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-x86_64.AppImage"
     },
     "arch": {
-      "sha256": "c1728f3d3f49d4f8d93b6c723db45ad3140acb371bc48057d6186ddcc66d6727",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/quattro-vpn-0.36.1-1-x86_64.pkg.tar.zst"
+      "sha256": "363d667107118bcc446a73985099f4f0cf05539ac26ea3e22c4238a23ae90a6f",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/quattro-vpn-0.36.2-1-x86_64.pkg.tar.zst"
     },
     "deb": {
-      "sha256": "ab3e1acd3964f84163e6d71b87329ff324d76aa5485d87156f7dab3a00b400e8",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/quattro-vpn_0.36.1_amd64.deb"
+      "sha256": "0e119711774b55c4cf44192929e61f1e0c0123ccdf13b7d25702c2e984549d7d",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/quattro-vpn_0.36.2_amd64.deb"
     },
     "rpm": {
-      "sha256": "6c0275ee7d0b1e28578d7f3e5ec0d31db4afe67d195655a8b80f1a6570eb45a6",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/quattro-vpn-0.36.1-1.x86_64.rpm"
+      "sha256": "e4f6d8eba658d6bbc8c5c3a212c6b944b8db05bf5e32a3783428a3fc45780657",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/quattro-vpn-0.36.2-1.x86_64.rpm"
     },
     "tarball": {
-      "sha256": "47a15c41a68b3d9810dc9539c2f788e05ba2a7b4abbe97d85867b600f4f1d3cd",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/quattro-vpn-0.36.1-linux-x86_64.tar.gz"
+      "sha256": "1d45991dc26734e1da78bae683e608b7169ada1bf580ccfeb96a35bc4af5ffe6",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/quattro-vpn-0.36.2-linux-x86_64.tar.gz"
     }
   },
-  "releaseNotes": "Quattro VPN 0.36.1:\n• Единый пульт управления Android TV (в приложении и вебе): пульт переведён на основные экраны приложения — все новые функции (селекторы, динамические папки, расширенная маршрутизация, кастомизация тем, DNS, диагностика и настройки подключения) теперь доступны на пульте автоматически.\n• Приоритет и порядок правил маршрутизации: порядок пользовательских правил теперь можно менять вручную (перетаскиванием и кнопками), а более конкретное правило для отдельного приложения или .exe автоматически имеет приоритет над общим правилом для родительской папки.\n• Скорость в битах в секунду: в шторке уведомлений Android, предпросмотре и статистике скорость теперь отображается в бит/с, Кбит/с, Мбит/с и Гбит/с вместо байт/с (объём трафика по-прежнему показывается в Б/КБ/МБ/ГБ).\n• Оптимизация клиента XICMP: увеличены буферы сокетов ОС, включён запрет фрагментации пакетов (DF), убраны лишние выделения памяти и блокировки на горячем пути — снижена нагрузка на CPU и память.\n• Исправлен конфликт маршрутизации папок и селекторов, а также защищено восстановление старых резервных копий LAN Proxy (авторизация по паролю сохраняется включённой).\n• Windows (установщик): добавлен резервный каталог распаковки MSI (C:\\Windows\\Temp) и подробный лог ошибок на этапе подготовки установки.\n• Linux (Fedora Kinoite / Bazzite / SELinux Enforcing): системный демон quattro-tunnel перенесён в /usr/libexec/quattro-vpn/quattro-tunnel — устранена ошибка запуска службы (status=203/EXEC).\n• Linux (Wayland / Hyprland / Omarchy / автозапуск): исправлен выбор бэкенда при GDK_BACKEND=wayland,x11,* (стабильный трей через XWayland/X11) и доработан автозапуск в свёрнутом виде (--minimized) с ожиданием StatusNotifierWatcher и Secret Service.",
-  "releaseNotesEn": "Quattro VPN 0.36.1:\n• Unified Android TV Remote (in-app and Web): the remote now runs on the real app screens, so every feature (Proxy Selectors, dynamic folders, advanced routing, theme customization, DNS, route diagnostics, and all connection settings) stays automatically in sync.\n• Routing rule order & specificity priority: custom routing rules can now be reordered manually (drag or buttons), and a more specific rule for an individual app or executable automatically takes precedence over a broader parent folder rule.\n• Bit-based speed display: Android notification shade, live preview, and traffic stats now show throughput in bps, Kbps, Mbps, and Gbps instead of bytes/s (transferred volume remains in B/KB/MB/GB).\n• XICMP client optimization: increased OS socket buffers, enabled Don't Fragment (DF), and eliminated hot-path heap allocations and lock contention to lower CPU and memory usage.\n• Fixed folder vs. selector routing conflicts and hardened legacy LAN Proxy backup restores so password authentication stays safely enabled.\n• Windows installer: added fallback MSI staging under C:\\Windows\\Temp and detailed bootstrapper failure diagnostics.\n• Linux (Fedora Kinoite / Bazzite / SELinux Enforcing): moved the quattro-tunnel system daemon to /usr/libexec/quattro-vpn/quattro-tunnel to fix systemd startup failures (status=203/EXEC).\n• Linux (Wayland / Hyprland / Omarchy / autostart): fixed backend selection when GDK_BACKEND=wayland,x11,* is set (restoring XWayland/X11 tray stability) and hardened --minimized login autostart to wait for StatusNotifierWatcher and Secret Service.",
-  "signature": "284nUnJrvyTnh6+1+qZB9WC/jfmH1nTISIpduCt/aRf5XVdtOoqYYdlIcRnVxaEEzoI1w9np1vdOUigGqms+DA==",
+  "releaseNotes": "Quattro VPN 0.36.2:\n• Карточка новых локаций после обновления подписки: теперь её можно закрыть свайпом, а закрытие стало плавным.\n• Уведомления о новых локациях в шторке и на десктопе отключены по умолчанию (при желании их по-прежнему можно включить в настройках).\n• Поле поиска (включая стиль «Жидкое стекло»): срабатывает по всей высоте поля, двойной клик по пустой области выделяет слово, тройной — весь запрос, а выделение текста перетягиванием больше не тянет и не смещает карточку.\n• Раздельное туннелирование (приложения): выбор нескольких приложений подряд больше не перезапускает VPN-туннель на каждое нажатие — изменения применяются одним обновлением при выходе с экрана или переключении приложения.\n• Исправлено отображение переключателя Kill Switch и состояния LAN Proxy в настройках (больше не сбрасываются визуально при повторном входе в раздел), а также поправлена вёрстка кнопок экспорта и импорта резервной копии на узких экранах.\n• Диагностика маршрутизации: в режиме TUN теперь корректно показывается, что локальный прокси не используется (вместо ошибочного «VPN выключен»).",
+  "releaseNotesEn": "Quattro VPN 0.36.2:\n• New locations banner after subscription refresh: now supports horizontal swipe-to-dismiss with smooth collapse and entrance animations.\n• New-location system notifications are now off by default across mobile and desktop (you can still enable them anytime in settings).\n• Search bar (including Liquid Glass style): full vertical hit area, double-click in empty space selects the word, triple-click selects the entire query, and drag-selecting text no longer stretches or shifts the glass pill.\n• Split Tunneling (apps): toggling multiple apps in a row no longer rebuilds the VPN tunnel on every tap — changes are applied in a single consolidated reload when leaving the screen or switching apps.\n• Fixed Kill Switch and LAN Proxy switches visually resetting on re-entering Connection settings, and fixed narrow-screen overflow on Backup Export/Import buttons.\n• Route diagnostics: pure TUN mode now accurately reports that the local proxy is unused instead of misleadingly showing \"VPN off\".",
+  "signature": "JLJdsejgVhPZCg+Umhl3beLeZsm7XMIm6YonCb06OmhseXvMUpekKOrFKITn4jHKHG+Zoh1Nj5eIGLYBfeEIAg==",
   "signatureAlg": "ed25519",
-  "version": "0.36.1",
+  "version": "0.36.2",
   "windows": {
-    "sha256": "505c760200ab8c35aceed67ef6a8580f3def53e77096fca3b9df5830ce68d5d2",
-    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.1/Quattro-0.36.1-Setup.exe"
+    "sha256": "2a156fb884283b8b3f42342379083a9dd2d3ccf7062945198a6d21239fd38b4b",
+    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-Setup.exe"
   }
 }
