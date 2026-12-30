@@ -1,85 +1,93 @@
 {
   "android": {
     "arm64-v8a": {
-      "sha256": "fc40e2d6834a44fdb1ec44ca6733da06e6fb17eb4e9d49f3c9a13af7bd564ac2",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-arm64-v8a.apk"
+      "sha256": "287a8ba9fce346f1f3670c06b08dede065085d7c8e467a0afa404d3bd6190c83",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-arm64-v8a.apk"
     },
     "armeabi-v7a": {
-      "sha256": "4830f79ab11a77906baf05a428317cc6cd7a7208bc5ecd8a5f35e085ea8fe991",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-armeabi-v7a.apk"
+      "sha256": "fa5b41e7b64f0fa8e1bbfec1ebe20b08787cc24d896a373241a6e2fdb29c8e85",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-armeabi-v7a.apk"
     },
     "universal": {
-      "sha256": "c4468d84b0e89e59b7cb7618d151aea450d9268895ad536470d8ab64dd943bfb",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-universal.apk"
+      "sha256": "1a80c7c7572bb0b68e8e035ea9014292cde35440d6f012052bf02841e153bd3f",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-universal.apk"
     },
     "x86_64": {
-      "sha256": "ef9649f7ebf6230684420f0ba498f329271c059d7623808d5edc4c86fc0c0678",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-x86_64.apk"
+      "sha256": "494b16c3cac973ac5fa29f50a11af5aebac06fd569089d4cab2e007f1065cfa8",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-x86_64.apk"
     }
   },
-  "buildNumber": 131,
+  "buildNumber": 132,
   "changelog": [
     {
       "itemsEn": [
-        "New locations banner after subscription refresh: now supports horizontal swipe-to-dismiss with smooth collapse and entrance animations.",
-        "New-location system notifications are now off by default across mobile and desktop (you can still enable them anytime in Server Changes History).",
-        "Search bar (including Liquid Glass style): full vertical hit area, double-click in empty space selects the word, triple-click selects the entire query, and drag-selecting text no longer stretches or shifts the glass pill."
+        "Single-line server titles & 5 row layouts: server names in the list and on the Home card now stay on one clean line while feature icons and technical tags (10G, Torrent, Hy2, XICMP) move to a calm pastel second row. Pick between Standard, Compact, Clean, Minimal, and Classic with a live preview in View & Sorting or Theme Customization → Interface.",
+        "Customizable server badge icons: defaults to familiar emoji (🎮 ⚡️ ⭐️), with instant switching to Material, Duotone, or Outline icon sets. Both layout and icon style are persisted in settings backups and synced with Android TV Remote."
       ],
       "itemsRu": [
-        "Карточка новых локаций после обновления подписки: теперь её можно закрыть свайпом в сторону, а само закрытие и появление стали плавными.",
-        "Уведомления о новых локациях в шторке и на десктопе теперь отключены по умолчанию (при желании их можно включить в истории изменений серверов).",
-        "Поле поиска (включая стиль «Жидкое стекло»): кликабельна вся высота карточки, двойной клик по пустой области выделяет слово, тройной — весь запрос, а выделение текста перетягиванием больше не тянет и не смещает саму карточку."
+        "Однострочные названия серверов и 5 макетов списка: названия в списке серверов и на главном экране теперь отображаются в одну строку, а иконки и технические теги (10G, Torrent, Hy2, XICMP) вынесены во вторую строку в мягком пастельном стиле. В меню «Вид и сортировка» и «Кастомизация темы → Интерфейс» доступен живой предпросмотр и выбор макета (Стандарт, Краткий, Чистый, Минимал, Классика).",
+        "Настраиваемые значки серверов: по умолчанию используются привычные эмодзи (🎮 ⚡️ ⭐️), а в настройках можно переключить их на Material, Duotone или Контур. Выбранные макет и стиль значков сохраняются в резервной копии и синхронизируются с пультом ТВ."
       ],
-      "kind": "improved",
-      "titleEn": "Improvements",
-      "titleRu": "Улучшения"
+      "kind": "added",
+      "titleEn": "New",
+      "titleRu": "Новое"
     },
     {
       "itemsEn": [
-        "Split Tunneling (apps): toggling multiple apps in a row no longer rebuilds the VPN tunnel on every tap — changes are applied in a single consolidated reload when leaving the screen or switching apps.",
-        "Connection settings: fixed Kill Switch and LAN Proxy switches visually resetting on re-entering the section, and fixed narrow-screen overflow on Backup Export/Import buttons.",
-        "Route diagnostics: pure TUN mode now accurately reports that the local proxy is unused instead of misleadingly showing \"VPN off\"."
+        "Scrollbars & overscroll polish: scrollbars now stay clear of rounded modal card corners and bottom curved screen edges / gesture bars; fixed uneven control stretching on edge overscroll in View & Sorting, and eliminated thumb resizing/jumping in Server Changes History and What's New.",
+        "Search bar: fixed vertical offset of the \"Search\" hint text inside single-line search fields."
       ],
       "itemsRu": [
-        "Раздельное туннелирование (приложения): выбор нескольких приложений подряд больше не перезапускает VPN-туннель на каждое нажатие — все изменения применяются одним обновлением при выходе с экрана или переключении приложения.",
-        "Настройки подключения: исправлено визуальное сбрасывание переключателя Kill Switch и состояния LAN Proxy при повторном входе в раздел, а также поправлена вёрстка кнопок экспорта и импорта резервной копии на узких экранах.",
-        "Диагностика маршрутизации: в режиме TUN теперь корректно отображается, что локальный прокси не используется (вместо ошибочного «VPN выключен»)."
+        "Скроллбар и плавность прокрутки: полоса прокрутки теперь учитывает скругления модальных шторок/диалогов и нижних углов экрана с системной панелью жестов; исправлено неравномерное растягивание элементов при упоре в край в «Вид и сортировка», а также устранены скачки и изменение размера ползунка в «Истории изменений серверов» и разделе «Что нового».",
+        "Поле поиска: исправлено вертикальное смещение подсказки «Поиск» внутри строки поиска."
       ],
       "kind": "fixed",
       "titleEn": "Fixes",
       "titleRu": "Исправления"
+    },
+    {
+      "itemsEn": [
+        "Home screen widget: added smooth \"Connecting…\" / \"Disconnecting…\" transition states without bouncing back during tunnel startup or stop, double-tap debounce, and a refreshed tall widget layout showing active node and mode (TUN / Proxy)."
+      ],
+      "itemsRu": [
+        "Виджет на главном экране: добавлены плавные переходные состояния «Подключение…» / «Отключение…» без отскока назад при старте или остановке туннеля, защита от двойного нажатия и обновлённая вёрстка высокого виджета с отображением активного узла и режима (TUN / Прокси)."
+      ],
+      "kind": "android",
+      "platform": "android",
+      "titleEn": "Android",
+      "titleRu": "Android"
     }
   ],
   "forceUpdate": false,
   "linux": {
     "appimage": {
-      "sha256": "c3148d3d008f003a26ad09b6c4694a932f8faa0de6e8e88171cf26aedde58cf2",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-x86_64.AppImage"
+      "sha256": "b03313528ce919e3ea6f5ac0a43fff652117dba75c9832c3fcc7aa3fdb0249db",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-x86_64.AppImage"
     },
     "arch": {
-      "sha256": "363d667107118bcc446a73985099f4f0cf05539ac26ea3e22c4238a23ae90a6f",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/quattro-vpn-0.36.2-1-x86_64.pkg.tar.zst"
+      "sha256": "d134e81f5ad64ef136acd7ac6d8ceb6d61b3656759f66c78e0617028486cdd9b",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/quattro-vpn-0.36.3-1-x86_64.pkg.tar.zst"
     },
     "deb": {
-      "sha256": "0e119711774b55c4cf44192929e61f1e0c0123ccdf13b7d25702c2e984549d7d",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/quattro-vpn_0.36.2_amd64.deb"
+      "sha256": "007f5d9bf8bba71a7d2cfb61b0103e1fffa9023405d3b68791c7d2e33b7d5ea2",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/quattro-vpn_0.36.3_amd64.deb"
     },
     "rpm": {
-      "sha256": "e4f6d8eba658d6bbc8c5c3a212c6b944b8db05bf5e32a3783428a3fc45780657",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/quattro-vpn-0.36.2-1.x86_64.rpm"
+      "sha256": "a860cedcc936cb8c3117fd6704e335f82e5454d7190f8904d364f1f2e3f349e2",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/quattro-vpn-0.36.3-1.x86_64.rpm"
     },
     "tarball": {
-      "sha256": "1d45991dc26734e1da78bae683e608b7169ada1bf580ccfeb96a35bc4af5ffe6",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/quattro-vpn-0.36.2-linux-x86_64.tar.gz"
+      "sha256": "53222fbbc57bb05dfa216b31c36f396617cf3d57e5e3d8a27db758fcf8838299",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/quattro-vpn-0.36.3-linux-x86_64.tar.gz"
     }
   },
-  "releaseNotes": "Quattro VPN 0.36.2:\n• Карточка новых локаций после обновления подписки: теперь её можно закрыть свайпом, а закрытие стало плавным.\n• Уведомления о новых локациях в шторке и на десктопе отключены по умолчанию (при желании их по-прежнему можно включить в настройках).\n• Поле поиска (включая стиль «Жидкое стекло»): срабатывает по всей высоте поля, двойной клик по пустой области выделяет слово, тройной — весь запрос, а выделение текста перетягиванием больше не тянет и не смещает карточку.\n• Раздельное туннелирование (приложения): выбор нескольких приложений подряд больше не перезапускает VPN-туннель на каждое нажатие — изменения применяются одним обновлением при выходе с экрана или переключении приложения.\n• Исправлено отображение переключателя Kill Switch и состояния LAN Proxy в настройках (больше не сбрасываются визуально при повторном входе в раздел), а также поправлена вёрстка кнопок экспорта и импорта резервной копии на узких экранах.\n• Диагностика маршрутизации: в режиме TUN теперь корректно показывается, что локальный прокси не используется (вместо ошибочного «VPN выключен»).",
-  "releaseNotesEn": "Quattro VPN 0.36.2:\n• New locations banner after subscription refresh: now supports horizontal swipe-to-dismiss with smooth collapse and entrance animations.\n• New-location system notifications are now off by default across mobile and desktop (you can still enable them anytime in settings).\n• Search bar (including Liquid Glass style): full vertical hit area, double-click in empty space selects the word, triple-click selects the entire query, and drag-selecting text no longer stretches or shifts the glass pill.\n• Split Tunneling (apps): toggling multiple apps in a row no longer rebuilds the VPN tunnel on every tap — changes are applied in a single consolidated reload when leaving the screen or switching apps.\n• Fixed Kill Switch and LAN Proxy switches visually resetting on re-entering Connection settings, and fixed narrow-screen overflow on Backup Export/Import buttons.\n• Route diagnostics: pure TUN mode now accurately reports that the local proxy is unused instead of misleadingly showing \"VPN off\".",
-  "signature": "JLJdsejgVhPZCg+Umhl3beLeZsm7XMIm6YonCb06OmhseXvMUpekKOrFKITn4jHKHG+Zoh1Nj5eIGLYBfeEIAg==",
+  "releaseNotes": "Quattro VPN 0.36.3:\n• Однострочные названия серверов и 5 макетов списка: названия в списке серверов и на главном экране теперь выводятся в одну строку, а иконки и технические теги (10G, Torrent, Hy2, XICMP) перенесены во вторую строку в спокойном пастельном стиле. В меню «Вид и сортировка» и в «Кастомизация темы → Интерфейс» появился живой предпросмотр и выбор из 5 макетов (Стандарт, Краткий, Чистый, Минимал, Классика).\n• Настраиваемые значки серверов: по умолчанию используются привычные эмодзи (🎮 ⚡️ ⭐️), а в настройках можно переключить их на Material, Duotone или Контур. Выбранные макет и стиль значков сохраняются в резервной копии и синхронизируются с пультом ТВ.\n• Скроллбар и плавность прокрутки: полоса прокрутки теперь учитывает скругления модальных шторок/диалогов и нижних углов экрана с системной панелью жестов; исправлено странное растягивание элементов при упоре в край в «Вид и сортировка», а также устранены скачки и изменение размера ползунка в «Истории изменений серверов» и разделе «Что нового».\n• Поле поиска: исправлено вертикальное смещение подсказки «Поиск» внутри строки поиска.\n• Android (виджет на главном экране): добавлены плавные переходные состояния «Подключение…» / «Отключение…» без отскока назад при старте или остановке туннеля, защита от двойного нажатия и обновлённая вёрстка высокого виджета с отображением активного узла и режима (TUN / Прокси).",
+  "releaseNotesEn": "Quattro VPN 0.36.3:\n• Single-line server titles & 5 row layouts: server names in the list and on the Home card now stay on one clean line while feature icons and technical tags (10G, Torrent, Hy2, XICMP) move to a calm pastel second row. Pick between Standard, Compact, Clean, Minimal, and Classic with a live preview in View & Sorting or Theme Customization → Interface.\n• Customizable server badge icons: defaults to familiar emoji (🎮 ⚡️ ⭐️), with instant switching to Material, Duotone, or Outline icon sets. Both layout and icon style are persisted in settings backups and synced with Android TV Remote.\n• Scrollbars & overscroll polish: scrollbars now stay clear of rounded modal card corners and bottom curved screen edges / gesture bars; fixed uneven control stretching on edge overscroll in View & Sorting, and eliminated thumb resizing/jumping in Server Changes History and What's New.\n• Search bar: fixed vertical offset of the \"Search\" hint text inside single-line search fields.\n• Android (home screen widget): added smooth \"Connecting…\" / \"Disconnecting…\" transition states without bouncing back during tunnel startup or stop, double-tap debounce, and a refreshed tall widget layout showing active node and mode (TUN / Proxy).",
+  "signature": "6uYETJPRLK2gsX2weYeRXgDUN4sgbylzknTDbd8mt3dn/X5akDKiRgEc2YkdvBRibEryYihrB/CffFNWnReZBA==",
   "signatureAlg": "ed25519",
-  "version": "0.36.2",
+  "version": "0.36.3",
   "windows": {
-    "sha256": "2a156fb884283b8b3f42342379083a9dd2d3ccf7062945198a6d21239fd38b4b",
-    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.2/Quattro-0.36.2-Setup.exe"
+    "sha256": "18a3289ea604d7df6347f61793044295748a3406087f47b5fc8fa08c7d00731c",
+    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-Setup.exe"
   }
 }
