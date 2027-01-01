@@ -1,32 +1,34 @@
 {
   "android": {
     "arm64-v8a": {
-      "sha256": "287a8ba9fce346f1f3670c06b08dede065085d7c8e467a0afa404d3bd6190c83",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-arm64-v8a.apk"
+      "sha256": "db4f30803297bbd36334b00f626c11f1dec32b7c3a061c82cf2158d0dde68f7b",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-arm64-v8a.apk"
     },
     "armeabi-v7a": {
-      "sha256": "fa5b41e7b64f0fa8e1bbfec1ebe20b08787cc24d896a373241a6e2fdb29c8e85",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-armeabi-v7a.apk"
+      "sha256": "ea9685a0663d7104e56b58bdeea249a07a9bdcda1af7b3aa336cf6dfb736e5e7",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-armeabi-v7a.apk"
     },
     "universal": {
-      "sha256": "1a80c7c7572bb0b68e8e035ea9014292cde35440d6f012052bf02841e153bd3f",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-universal.apk"
+      "sha256": "74658dbc9c866bbb0813dd1dd25ba25d30475815b45205eb87d0c93ad42c8fa1",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-universal.apk"
     },
     "x86_64": {
-      "sha256": "494b16c3cac973ac5fa29f50a11af5aebac06fd569089d4cab2e007f1065cfa8",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-x86_64.apk"
+      "sha256": "53ca0c9425e31151f6419dd86b14a00295981f579a715a03e353835b24dea37e",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-x86_64.apk"
     }
   },
-  "buildNumber": 132,
+  "buildNumber": 133,
   "changelog": [
     {
       "itemsEn": [
-        "Single-line server titles & 5 row layouts: server names in the list and on the Home card now stay on one clean line while feature icons and technical tags (10G, Torrent, Hy2, XICMP) move to a calm pastel second row. Pick between Standard, Compact, Clean, Minimal, and Classic with a live preview in View & Sorting or Theme Customization → Interface.",
-        "Customizable server badge icons: defaults to familiar emoji (🎮 ⚡️ ⭐️), with instant switching to Material, Duotone, or Outline icon sets. Both layout and icon style are persisted in settings backups and synced with Android TV Remote."
+        "Proxy Chains (Multihop): build and save custom entry → exit chains (for example, an LTE entry node leading to any destination country). Saved chains behave like regular locations with a dual flag and an edit button — ping, reorder, favorite, place in custom folders, or assign to Proxy Selectors.",
+        "Direct LTE entries for chains: entry selection offers dedicated single-hop LTE nodes without extra intermediate hops, keeping Unlimited badges, traffic multipliers (0.1X / 0.5X / 1X), protocol tags, and LTE Auto.",
+        "Server changes banner toggle: removed the duplicate location list from the \"Subscription updated\" dialog and added a toggle in Server Changes History to hide the changes banner in the server list completely (synced with Android TV Remote and settings backups)."
       ],
       "itemsRu": [
-        "Однострочные названия серверов и 5 макетов списка: названия в списке серверов и на главном экране теперь отображаются в одну строку, а иконки и технические теги (10G, Torrent, Hy2, XICMP) вынесены во вторую строку в мягком пастельном стиле. В меню «Вид и сортировка» и «Кастомизация темы → Интерфейс» доступен живой предпросмотр и выбор макета (Стандарт, Краткий, Чистый, Минимал, Классика).",
-        "Настраиваемые значки серверов: по умолчанию используются привычные эмодзи (🎮 ⚡️ ⭐️), а в настройках можно переключить их на Material, Duotone или Контур. Выбранные макет и стиль значков сохраняются в резервной копии и синхронизируются с пультом ТВ."
+        "Цепочки прокси (Multihop): собирайте и сохраняйте свои цепочки из входного и выходного серверов (например, LTE-вход → нужная зарубежная страна). Цепочки отображаются в списке как обычные локации с двойным флагом и кнопкой редактирования: их можно пинговать, перетаскивать, добавлять в Избранное, свои папки и выбирать в селекторах прокси.",
+        "Выделенные LTE-входы для цепочек: при выборе входа доступны прямые LTE-узлы без лишнего промежуточного выхода, с пометками «Безлимит», коэффициентами (0.1X / 0.5X / 1X), метками протоколов и Авто-выбором LTE.",
+        "Настройка карточки изменений серверов: убран лишний список локаций из окна «Подписка обновлена», а в «Истории изменений серверов» появился переключатель, позволяющий полностью отключить баннер новых локаций в списке (синхронизируется с пультом ТВ и бэкапом)."
       ],
       "kind": "added",
       "titleEn": "New",
@@ -34,12 +36,27 @@
     },
     {
       "itemsEn": [
-        "Scrollbars & overscroll polish: scrollbars now stay clear of rounded modal card corners and bottom curved screen edges / gesture bars; fixed uneven control stretching on edge overscroll in View & Sorting, and eliminated thumb resizing/jumping in Server Changes History and What's New.",
-        "Search bar: fixed vertical offset of the \"Search\" hint text inside single-line search fields."
+        "End-to-end chain ping & reliable LTE probes: chain pings measure true latency across both hops (connected or disconnected) without double-counting traffic, and dual-stack (IPv4/IPv6) probes now retry cleanly instead of intermittently failing.",
+        "Protocol tags & smooth location pickers: VLESS / gRPC / XHTTP tags and Unlimited labels now appear cleanly below the title; chain and selector pickers render the active theme background and smooth cached Liquid Glass scrolling.",
+        "Encrypted fallback DNS: built-in public DNS presets (including Quad9 with threat filtering preserved) automatically fail over to a secondary encrypted server if the primary is unreachable.",
+        "Subscription section dividers: section headers no longer truncate unevenly, appear in selector pickers, and are strictly excluded from search, Favorites, selection, and Auto candidates."
       ],
       "itemsRu": [
-        "Скроллбар и плавность прокрутки: полоса прокрутки теперь учитывает скругления модальных шторок/диалогов и нижних углов экрана с системной панелью жестов; исправлено неравномерное растягивание элементов при упоре в край в «Вид и сортировка», а также устранены скачки и изменение размера ползунка в «Истории изменений серверов» и разделе «Что нового».",
-        "Поле поиска: исправлено вертикальное смещение подсказки «Поиск» внутри строки поиска."
+        "Сквозной пинг цепочек и стабильные LTE-замеры: замер показывает реальную задержку через оба сервера (при включённом и выключенном VPN) без двойного подсчёта трафика, а также исправлены пропуски пинга на dual-stack (IPv4/IPv6) локациях.",
+        "Метки протоколов и плавный выбор локаций: протоколы VLESS / gRPC / XHTTP и пометка «Безлимит» вынесены в аккуратные теги под названием; экраны выбора локаций для цепочек и селекторов получили фон активной темы и плавную прокрутку в стиле «Жидкое стекло».",
+        "Резервный зашифрованный DNS: встроенные публичные DNS-пресеты (включая Quad9 с сохранением фильтрации) автоматически переключаются на резервный сервер при временной недоступности основного.",
+        "Разделители подписки: заголовки разделов больше не обрезаются, отображаются в селекторах и не попадают в поиск, Избранное, выбор сервера и Автовыбор."
+      ],
+      "kind": "improved",
+      "titleEn": "Improvements",
+      "titleRu": "Улучшения"
+    },
+    {
+      "itemsEn": [
+        "Selectors, Favorites & TV Remote: fixed precedence of individual .exe rules over overlapping folder selectors; long-pressing a server name in Favorites once again drags rows instead of removing them; improved route diagnostics and chain support on Android TV Remote."
+      ],
+      "itemsRu": [
+        "Селекторы, Избранное и ТВ: исправлен приоритет правил для отдельных .exe поверх папок в селекторах; долгое нажатие на название сервера в Избранном снова перетаскивает строку вместо удаления; улучшена диагностика маршрута и поддержка цепочек в пульте Android TV."
       ],
       "kind": "fixed",
       "titleEn": "Fixes",
@@ -47,47 +64,61 @@
     },
     {
       "itemsEn": [
-        "Home screen widget: added smooth \"Connecting…\" / \"Disconnecting…\" transition states without bouncing back during tunnel startup or stop, double-tap debounce, and a refreshed tall widget layout showing active node and mode (TUN / Proxy)."
+        "Huawei / Impeller graphics: fixed dark outline and triangular glow artifacts on backgrounds, buttons, Liquid Glass, and snow overlays.",
+        "Widget & active ping: fixed truncation of the active location in compact tall widgets; fixed Auto-selector pings appearing as the main server ping in bypass-by-default mode."
       ],
       "itemsRu": [
-        "Виджет на главном экране: добавлены плавные переходные состояния «Подключение…» / «Отключение…» без отскока назад при старте или остановке туннеля, защита от двойного нажатия и обновлённая вёрстка высокого виджета с отображением активного узла и режима (TUN / Прокси)."
+        "Графика на Huawei / Impeller: исправлены тёмные контуры и артефакты мягких свечений фона, кнопок, «Жидкого стекла» и снега.",
+        "Виджет и активный пинг: исправлено обрезание названия локации и активного узла в компактном виджете; устранён баг, из-за которого в режиме «мимо VPN по умолчанию» пинг Авто-селектора мог отображаться как пинг основного сервера."
       ],
       "kind": "android",
       "platform": "android",
       "titleEn": "Android",
       "titleRu": "Android"
+    },
+    {
+      "itemsEn": [
+        "IPv6 & LAN access: when IPv6 is disabled in VPN settings, local IPv6 LAN access now stays open while public IPv6 and IPv6 DNS remain blocked via WFP; fixed TUN startup on adapters with IPv6 disabled."
+      ],
+      "itemsRu": [
+        "IPv6 и локальная сеть: при выключенном IPv6 в VPN доступ к локальной сети по IPv6 теперь сохраняется, а публичный IPv6 и DNS по IPv6 надёжно блокируются; исправлен запуск TUN на ПК с отключённым IPv6 на сетевом адаптере."
+      ],
+      "kind": "windows",
+      "platform": "windows",
+      "titleEn": "Windows",
+      "titleRu": "Windows"
     }
   ],
   "forceUpdate": false,
   "linux": {
     "appimage": {
-      "sha256": "b03313528ce919e3ea6f5ac0a43fff652117dba75c9832c3fcc7aa3fdb0249db",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-x86_64.AppImage"
+      "sha256": "af4e8a1e167934d7c29d684c31cac2481d7fdde93fd84b3ae3353e4e254875bb",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-x86_64.AppImage"
     },
     "arch": {
-      "sha256": "d134e81f5ad64ef136acd7ac6d8ceb6d61b3656759f66c78e0617028486cdd9b",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/quattro-vpn-0.36.3-1-x86_64.pkg.tar.zst"
+      "sha256": "bac5c546de4720f4ea95d3191fb0d67dbdbb3b1327b24c985c988c77b1279812",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/quattro-vpn-0.37.0-1-x86_64.pkg.tar.zst"
     },
     "deb": {
-      "sha256": "007f5d9bf8bba71a7d2cfb61b0103e1fffa9023405d3b68791c7d2e33b7d5ea2",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/quattro-vpn_0.36.3_amd64.deb"
+      "sha256": "22c3eb0e0778ae8399b52115db5f54ff995a20462398a584506457473c3c8d06",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/quattro-vpn_0.37.0_amd64.deb"
     },
     "rpm": {
-      "sha256": "a860cedcc936cb8c3117fd6704e335f82e5454d7190f8904d364f1f2e3f349e2",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/quattro-vpn-0.36.3-1.x86_64.rpm"
+      "sha256": "cb6d2c9efe72706de0a0d62891ed7bc9d409253c2b77edb79ec32fa6ff9b86ac",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/quattro-vpn-0.37.0-1.x86_64.rpm"
     },
     "tarball": {
-      "sha256": "53222fbbc57bb05dfa216b31c36f396617cf3d57e5e3d8a27db758fcf8838299",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/quattro-vpn-0.36.3-linux-x86_64.tar.gz"
+      "sha256": "65012ca08e0acab98d9ecf56d05dd43220745c5534a20d1d898dfc1cd4879b67",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/quattro-vpn-0.37.0-linux-x86_64.tar.gz"
     }
   },
-  "releaseNotes": "Quattro VPN 0.36.3:\n• Однострочные названия серверов и 5 макетов списка: названия в списке серверов и на главном экране теперь выводятся в одну строку, а иконки и технические теги (10G, Torrent, Hy2, XICMP) перенесены во вторую строку в спокойном пастельном стиле. В меню «Вид и сортировка» и в «Кастомизация темы → Интерфейс» появился живой предпросмотр и выбор из 5 макетов (Стандарт, Краткий, Чистый, Минимал, Классика).\n• Настраиваемые значки серверов: по умолчанию используются привычные эмодзи (🎮 ⚡️ ⭐️), а в настройках можно переключить их на Material, Duotone или Контур. Выбранные макет и стиль значков сохраняются в резервной копии и синхронизируются с пультом ТВ.\n• Скроллбар и плавность прокрутки: полоса прокрутки теперь учитывает скругления модальных шторок/диалогов и нижних углов экрана с системной панелью жестов; исправлено странное растягивание элементов при упоре в край в «Вид и сортировка», а также устранены скачки и изменение размера ползунка в «Истории изменений серверов» и разделе «Что нового».\n• Поле поиска: исправлено вертикальное смещение подсказки «Поиск» внутри строки поиска.\n• Android (виджет на главном экране): добавлены плавные переходные состояния «Подключение…» / «Отключение…» без отскока назад при старте или остановке туннеля, защита от двойного нажатия и обновлённая вёрстка высокого виджета с отображением активного узла и режима (TUN / Прокси).",
-  "releaseNotesEn": "Quattro VPN 0.36.3:\n• Single-line server titles & 5 row layouts: server names in the list and on the Home card now stay on one clean line while feature icons and technical tags (10G, Torrent, Hy2, XICMP) move to a calm pastel second row. Pick between Standard, Compact, Clean, Minimal, and Classic with a live preview in View & Sorting or Theme Customization → Interface.\n• Customizable server badge icons: defaults to familiar emoji (🎮 ⚡️ ⭐️), with instant switching to Material, Duotone, or Outline icon sets. Both layout and icon style are persisted in settings backups and synced with Android TV Remote.\n• Scrollbars & overscroll polish: scrollbars now stay clear of rounded modal card corners and bottom curved screen edges / gesture bars; fixed uneven control stretching on edge overscroll in View & Sorting, and eliminated thumb resizing/jumping in Server Changes History and What's New.\n• Search bar: fixed vertical offset of the \"Search\" hint text inside single-line search fields.\n• Android (home screen widget): added smooth \"Connecting…\" / \"Disconnecting…\" transition states without bouncing back during tunnel startup or stop, double-tap debounce, and a refreshed tall widget layout showing active node and mode (TUN / Proxy).",
-  "signature": "6uYETJPRLK2gsX2weYeRXgDUN4sgbylzknTDbd8mt3dn/X5akDKiRgEc2YkdvBRibEryYihrB/CffFNWnReZBA==",
+  "releaseNotes": "Quattro VPN 0.37.0:\n• Цепочки прокси (Multihop) — теперь можно собирать свои цепочки из входного и выходного серверов (например, LTE-вход -> нужная зарубежная страна). Цепочки отображаются в списке как обычные локации с двойным флагом и кнопкой редактирования: их можно пинговать, перетаскивать, добавлять в Избранное, свои папки и выбирать в селекторах прокси.\n• Выделенные LTE-входы для цепочек — при выборе входа доступны прямые LTE-узлы без лишнего промежуточного выхода, с пометками «Безлимит», коэффициентами (0.1X / 0.5X / 1X), метками протоколов и Авто-выбором LTE.\n• Настройка карточки изменений серверов — убран лишний список локаций из окна «Подписка обновлена», а в «Истории изменений серверов» появился переключатель, позволяющий полностью отключить баннер новых локаций в списке (синхронизируется с пультом ТВ и бэкапом).\n• Сквозной пинг цепочек и стабильные LTE-замеры — замер показывает реальную задержку через оба сервера (при включённом и выключенном VPN) без двойного подсчёта трафика, а также исправлены пропуски пинга на dual-stack (IPv4/IPv6) локациях.\n• Метки протоколов и плавный выбор локаций — протоколы VLESS / gRPC / XHTTP и пометка «Безлимит» вынесены в аккуратные теги под названием; экраны выбора локаций для цепочек и селекторов получили фон активной темы и плавную прокрутку в стиле «Жидкое стекло».\n• Резервный зашифрованный DNS и разделители подписки — встроенные DNS-пресеты (включая Quad9 с фильтрацией угроз) автоматически используют резервный зашифрованный сервер; заголовки разделов подписки больше не обрезаются и не попадают в выбор сервера, поиск и Автовыбор.\n• Android — исправлены тёмные контуры и артефакты мягких свечений на Huawei / Impeller, обрезание активного узла в компактном виджете и отображение пинга Авто-селектора.\n• Windows — при выключенном IPv6 в VPN доступ к локальной сети по IPv6 теперь сохраняется, а публичный IPv6 и DNS по IPv6 надёжно блокируются; исправлен запуск TUN на ПК с отключённым IPv6 на сетевом адаптере.",
+  "releaseNotesEn": "Quattro VPN 0.37.0:\n• Proxy Chains (Multihop): build and save custom entry -> exit chains (for example, an LTE entry node leading to any destination country). Saved chains behave like regular locations with a dual flag and an edit button — ping, reorder, favorite, add to custom folders, or assign to Proxy Selectors.\n• Direct LTE entries for chains: entry selection offers dedicated single-hop LTE nodes without extra intermediate hops, keeping Unlimited badges, traffic multipliers (0.1X / 0.5X / 1X), protocol tags, and LTE Auto.\n• Server changes banner toggle: removed the duplicate location list from the \"Subscription updated\" dialog and added a toggle in Server Changes History to hide the changes banner in the server list completely (synced with Android TV Remote and settings backups).\n• End-to-end chain ping & reliable LTE probes: chain pings measure true latency across both hops (connected or disconnected) without double-counting traffic, and dual-stack (IPv4/IPv6) probes now retry cleanly instead of intermittently failing.\n• Protocol tags & smooth location pickers: VLESS / gRPC / XHTTP tags and Unlimited labels appear cleanly below the title; chain and selector pickers render the active theme background and smooth cached Liquid Glass scrolling.\n• Encrypted fallback DNS & section dividers: built-in public DNS presets (including Quad9 with threat filtering preserved) automatically fail over to a secondary encrypted server; subscription dividers no longer truncate unevenly and stay excluded from selection, search, and Auto.\n• Android: fixed dark glow outline artifacts on Huawei / Impeller, compact tall widget truncation, and Auto-selector active ping display.\n• Windows: local IPv6 LAN access now stays open when VPN IPv6 is disabled while public IPv6 and IPv6 DNS stay blocked via WFP; fixed TUN startup on IPv6-disabled adapters.",
+  "signature": "y5PkmUMja50FUgQBpBqR/NAj/LZ+7/CWvZyRAuoisRV5fL9AM9c78cRmYRbALtWt6HqV5lBkfDszIyP1JiE7CQ==",
   "signatureAlg": "ed25519",
-  "version": "0.36.3",
+  "version": "0.37.0",
   "windows": {
-    "sha256": "18a3289ea604d7df6347f61793044295748a3406087f47b5fc8fa08c7d00731c",
-    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.36.3/Quattro-0.36.3-Setup.exe"
+    "sha256": "6a6b32ed805869422c085475482ac5a5a1cae03a46436b114b254d87d8b9730e",
+    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-Setup.exe"
   }
 }
