@@ -48,17 +48,6 @@
     },
     {
       "itemsEn": [
-        "Subscription authenticity & reliability: enforced cryptographic Ed25519 subscription verification and improved conditional caching (304) and metadata reconciliation."
-      ],
-      "itemsRu": [
-        "Защита и стабильность подписок: добавлена криптографическая проверка подлинности подписки (Ed25519), а также улучшена обработка кэширования (304) и синхронизации метаданных."
-      ],
-      "kind": "improved",
-      "titleEn": "Improvements",
-      "titleRu": "Улучшения"
-    },
-    {
-      "itemsEn": [
         "Liquid Glass timer & rim highlights: fixed connection timer freeze on the Home screen when Liquid Glass is active across modal overlays; eliminated the sudden specular jump along card borders during touch drag."
       ],
       "itemsRu": [
@@ -102,9 +91,9 @@
       "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/Quattro-0.37.1-macOS.pkg"
     }
   },
-  "releaseNotes": "Quattro VPN 0.37.1:\n• Локальный HTTP API (127.0.0.1) — опциональный интерфейс управления для скриптов, виджетов и AI-агентов (выключен по умолчанию). Поддерживает статус, список серверов и цепочек, пинг, подключение и отключение, смену режимов и селекторов с авторизацией по Bearer-токену.\n• Удобный адрес quattro.local для LAN Proxy — при раздаче VPN по локальной сети приложение публикует mDNS-имя quattro.local на Android, Windows, Linux и macOS: подключайте другие устройства по постоянному адресу quattro.local:порт.\n• macOS — режим работы из строки меню (Menu Bar) без значка в Dock: по клику на Q открывается компактное живое мини-окно (popover), а по правому клику — быстрое меню. Добавлена опциональная настройка «Скорость в строке меню» рядом с иконкой Q.\n• Защита и стабильность подписок — добавлена криптографическая проверка подлинности подписки (Ed25519), улучшена обработка кэширования (304) и синхронизации метаданных.\n• Исправления «Жидкого стекла» — исправлено зависание таймера подключения при закрытии всплывающих панелей и устранён резкий скачок блика на границе карточки при движении пальца.",
-  "releaseNotesEn": "Quattro VPN 0.37.1:\n• Local HTTP API (127.0.0.1): opt-in loopback control interface for scripts, widgets, and AI agents (disabled by default). Supports status, servers and chains, ping, connect/disconnect, tunnel mode, and selector switching protected by a Bearer token.\n• quattro.local address for LAN Proxy: when sharing VPN over LAN, Quattro advertises the local mDNS name quattro.local across Android, Windows, Linux, and macOS so other devices can connect to quattro.local:port without tracking changing IP addresses.\n• macOS: Menu Bar mode lets Quattro run compactly from the top menu bar without taking Dock space, opening the live mini window (popover) under the Q icon with a right-click quick menu; plus an opt-in Speed in menu bar indicator next to Q.\n• Subscription authenticity & reliability: enforced cryptographic Ed25519 subscription verification and improved conditional caching (304) and metadata reconciliation.\n• Liquid Glass fixes: fixed connection timer freeze on the Home screen across modal overlays and eliminated the sudden specular jump along card borders during touch drag.",
-  "signature": "dsUS2RriFry8UCvtgNyos82DS6WcOCZgcCc645GW0Vfe0YSxITcVvhCwpNyZglH3rCObULj6oEvYn6xBpdbpCg==",
+  "releaseNotes": "Quattro VPN 0.37.1:\n• Локальный HTTP API (127.0.0.1) — опциональный интерфейс управления для скриптов, виджетов и AI-агентов (выключен по умолчанию). Поддерживает статус, список серверов и цепочек, пинг, подключение и отключение, смену режимов и селекторов с авторизацией по Bearer-токену.\n• Удобный адрес quattro.local для LAN Proxy — при раздаче VPN по локальной сети приложение публикует mDNS-имя quattro.local на Android, Windows, Linux и macOS: подключайте другие устройства по постоянному адресу quattro.local:порт.\n• macOS — режим работы из строки меню (Menu Bar) без значка в Dock: по клику на Q открывается компактное живое мини-окно (popover), а по правому клику — быстрое меню. Добавлена опциональная настройка «Скорость в строке меню» рядом с иконкой Q.\n• Исправления «Жидкого стекла» — исправлено зависание таймера подключения при закрытии всплывающих панелей и устранён резкий скачок блика на границе карточки при движении пальца.",
+  "releaseNotesEn": "Quattro VPN 0.37.1:\n• Local HTTP API (127.0.0.1): opt-in loopback control interface for scripts, widgets, and AI agents (disabled by default). Supports status, servers and chains, ping, connect/disconnect, tunnel mode, and selector switching protected by a Bearer token.\n• quattro.local address for LAN Proxy: when sharing VPN over LAN, Quattro advertises the local mDNS name quattro.local across Android, Windows, Linux, and macOS so other devices can connect to quattro.local:port without tracking changing IP addresses.\n• macOS: Menu Bar mode lets Quattro run compactly from the top menu bar without taking Dock space, opening the live mini window (popover) under the Q icon with a right-click quick menu; plus an opt-in Speed in menu bar indicator next to Q.\n• Liquid Glass fixes: fixed connection timer freeze on the Home screen across modal overlays and eliminated the sudden specular jump along card borders during touch drag.",
+  "signature": "xLlyoGIxpfqY4IOXTRbahTdRiqMI+DKu9p2o5uCI8Ohf4XInJWKwGnBU+aFFqL1Hx3fU5wVpUzvJMIG1K7DQCQ==",
   "signatureAlg": "ed25519",
   "version": "0.37.1",
   "windows": {
