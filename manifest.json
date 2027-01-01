@@ -1,34 +1,32 @@
 {
   "android": {
     "arm64-v8a": {
-      "sha256": "db4f30803297bbd36334b00f626c11f1dec32b7c3a061c82cf2158d0dde68f7b",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-arm64-v8a.apk"
+      "sha256": "2320ed91d79aa26d3f53732d809c29c4f3e0b2f70fc27020cbb2e751fc012384",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/Quattro-0.37.1-arm64-v8a.apk"
     },
     "armeabi-v7a": {
-      "sha256": "ea9685a0663d7104e56b58bdeea249a07a9bdcda1af7b3aa336cf6dfb736e5e7",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-armeabi-v7a.apk"
+      "sha256": "93ce363dbb6361de9b9a604ece45ad8786b6771d39473886f77045b8b816fa6e",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/Quattro-0.37.1-armeabi-v7a.apk"
     },
     "universal": {
-      "sha256": "74658dbc9c866bbb0813dd1dd25ba25d30475815b45205eb87d0c93ad42c8fa1",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-universal.apk"
+      "sha256": "37ecdd4714ee3412b730feea66bd5bb5fba951accdb26fa635f67f60c0541794",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/Quattro-0.37.1-universal.apk"
     },
     "x86_64": {
-      "sha256": "53ca0c9425e31151f6419dd86b14a00295981f579a715a03e353835b24dea37e",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-x86_64.apk"
+      "sha256": "2cceb299946394fd3488c559b726300c0754b870152cbaf5459682e1ce4aa4f0",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/Quattro-0.37.1-x86_64.apk"
     }
   },
-  "buildNumber": 133,
+  "buildNumber": 134,
   "changelog": [
     {
       "itemsEn": [
-        "Proxy Chains (Multihop): build and save custom entry → exit chains (for example, an LTE entry node leading to any destination country). Saved chains behave like regular locations with a dual flag and an edit button — ping, reorder, favorite, place in custom folders, or assign to Proxy Selectors.",
-        "Direct LTE entries for chains: entry selection offers dedicated single-hop LTE nodes without extra intermediate hops, keeping Unlimited badges, traffic multipliers (0.1X / 0.5X / 1X), protocol tags, and LTE Auto.",
-        "Server changes banner toggle: removed the duplicate location list from the \"Subscription updated\" dialog and added a toggle in Server Changes History to hide the changes banner in the server list completely (synced with Android TV Remote and settings backups)."
+        "Local HTTP API (127.0.0.1): opt-in loopback control interface for scripts, widgets, and AI agents (disabled by default). Supports status, servers and chains, ping, connect/disconnect, tunnel mode, and selector switching protected by a Bearer token (Settings → Connection → Local API).",
+        "quattro.local address for LAN Proxy: when sharing VPN over LAN, Quattro advertises the local mDNS name quattro.local across Android, Windows, Linux, and macOS so other devices can connect to quattro.local:port without tracking changing IP addresses."
       ],
       "itemsRu": [
-        "Цепочки прокси (Multihop): собирайте и сохраняйте свои цепочки из входного и выходного серверов (например, LTE-вход → нужная зарубежная страна). Цепочки отображаются в списке как обычные локации с двойным флагом и кнопкой редактирования: их можно пинговать, перетаскивать, добавлять в Избранное, свои папки и выбирать в селекторах прокси.",
-        "Выделенные LTE-входы для цепочек: при выборе входа доступны прямые LTE-узлы без лишнего промежуточного выхода, с пометками «Безлимит», коэффициентами (0.1X / 0.5X / 1X), метками протоколов и Авто-выбором LTE.",
-        "Настройка карточки изменений серверов: убран лишний список локаций из окна «Подписка обновлена», а в «Истории изменений серверов» появился переключатель, позволяющий полностью отключить баннер новых локаций в списке (синхронизируется с пультом ТВ и бэкапом)."
+        "Локальный HTTP API (127.0.0.1): опциональный интерфейс управления для скриптов, виджетов и AI-агентов (выключен по умолчанию). Поддерживает статус, список серверов и цепочек, пинг, подключение и отключение, смену режимов и селекторов с авторизацией по Bearer-токену (Настройки → Подключение → Локальный API).",
+        "Удобный адрес quattro.local для LAN Proxy: при включённой раздаче VPN по локальной сети приложение публикует локальное mDNS-имя quattro.local (на Android, Windows, Linux и macOS) — подключайте другие устройства по постоянному адресу quattro.local:порт без поиска текущего IP."
       ],
       "kind": "added",
       "titleEn": "New",
@@ -36,16 +34,24 @@
     },
     {
       "itemsEn": [
-        "End-to-end chain ping & reliable LTE probes: chain pings measure true latency across both hops (connected or disconnected) without double-counting traffic, and dual-stack (IPv4/IPv6) probes now retry cleanly instead of intermittently failing.",
-        "Protocol tags & smooth location pickers: VLESS / gRPC / XHTTP tags and Unlimited labels now appear cleanly below the title; chain and selector pickers render the active theme background and smooth cached Liquid Glass scrolling.",
-        "Encrypted fallback DNS: built-in public DNS presets (including Quad9 with threat filtering preserved) automatically fail over to a secondary encrypted server if the primary is unreachable.",
-        "Subscription section dividers: section headers no longer truncate unevenly, appear in selector pickers, and are strictly excluded from search, Favorites, selection, and Auto candidates."
+        "Menu Bar mode: run Quattro compactly from the top menu bar without taking Dock space — clicking the Q icon opens the live mini window (popover) right below the bar, with a right-click quick menu.",
+        "Menu Bar speed indicator: new opt-in \"Speed in menu bar\" toggle displays real-time upload and download speeds right next to the Q icon."
       ],
       "itemsRu": [
-        "Сквозной пинг цепочек и стабильные LTE-замеры: замер показывает реальную задержку через оба сервера (при включённом и выключенном VPN) без двойного подсчёта трафика, а также исправлены пропуски пинга на dual-stack (IPv4/IPv6) локациях.",
-        "Метки протоколов и плавный выбор локаций: протоколы VLESS / gRPC / XHTTP и пометка «Безлимит» вынесены в аккуратные теги под названием; экраны выбора локаций для цепочек и селекторов получили фон активной темы и плавную прокрутку в стиле «Жидкое стекло».",
-        "Резервный зашифрованный DNS: встроенные публичные DNS-пресеты (включая Quad9 с сохранением фильтрации) автоматически переключаются на резервный сервер при временной недоступности основного.",
-        "Разделители подписки: заголовки разделов больше не обрезаются, отображаются в селекторах и не попадают в поиск, Избранное, выбор сервера и Автовыбор."
+        "Режим работы из строки меню (Menu Bar): приложение может жить компактно в верхней панели без иконки в Dock — по клику на Q открывается живое мини-окно (popover) прямо под панелью, а по правому клику доступно быстрое меню управления.",
+        "Индикатор скорости в строке меню: новая опциональная настройка «Скорость в строке меню» показывает текущую скорость отдачи и загрузки прямо рядом с иконкой Q."
+      ],
+      "kind": "macos",
+      "platform": "macos",
+      "titleEn": "macOS",
+      "titleRu": "macOS"
+    },
+    {
+      "itemsEn": [
+        "Subscription authenticity & reliability: enforced cryptographic Ed25519 subscription verification and improved conditional caching (304) and metadata reconciliation."
+      ],
+      "itemsRu": [
+        "Защита и стабильность подписок: добавлена криптографическая проверка подлинности подписки (Ed25519), а также улучшена обработка кэширования (304) и синхронизации метаданных."
       ],
       "kind": "improved",
       "titleEn": "Improvements",
@@ -53,82 +59,56 @@
     },
     {
       "itemsEn": [
-        "Selectors, Favorites & TV Remote: fixed precedence of individual .exe rules over overlapping folder selectors; long-pressing a server name in Favorites once again drags rows instead of removing them; improved route diagnostics and chain support on Android TV Remote."
+        "Liquid Glass timer & rim highlights: fixed connection timer freeze on the Home screen when Liquid Glass is active across modal overlays; eliminated the sudden specular jump along card borders during touch drag."
       ],
       "itemsRu": [
-        "Селекторы, Избранное и ТВ: исправлен приоритет правил для отдельных .exe поверх папок в селекторах; долгое нажатие на название сервера в Избранном снова перетаскивает строку вместо удаления; улучшена диагностика маршрута и поддержка цепочек в пульте Android TV."
+        "Таймер и блики «Жидкого стекла»: исправлено зависание таймера подключения на главном экране при включённом «Жидком стекле» и закрытии всплывающих панелей; устранён резкий скачок блика на границе карточки при движении пальца."
       ],
       "kind": "fixed",
       "titleEn": "Fixes",
       "titleRu": "Исправления"
-    },
-    {
-      "itemsEn": [
-        "Huawei / Impeller graphics: fixed dark outline and triangular glow artifacts on backgrounds, buttons, Liquid Glass, and snow overlays.",
-        "Widget & active ping: fixed truncation of the active location in compact tall widgets; fixed Auto-selector pings appearing as the main server ping in bypass-by-default mode."
-      ],
-      "itemsRu": [
-        "Графика на Huawei / Impeller: исправлены тёмные контуры и артефакты мягких свечений фона, кнопок, «Жидкого стекла» и снега.",
-        "Виджет и активный пинг: исправлено обрезание названия локации и активного узла в компактном виджете; устранён баг, из-за которого в режиме «мимо VPN по умолчанию» пинг Авто-селектора мог отображаться как пинг основного сервера."
-      ],
-      "kind": "android",
-      "platform": "android",
-      "titleEn": "Android",
-      "titleRu": "Android"
-    },
-    {
-      "itemsEn": [
-        "IPv6 & LAN access: when IPv6 is disabled in VPN settings, local IPv6 LAN access now stays open while public IPv6 and IPv6 DNS remain blocked via WFP; fixed TUN startup on adapters with IPv6 disabled."
-      ],
-      "itemsRu": [
-        "IPv6 и локальная сеть: при выключенном IPv6 в VPN доступ к локальной сети по IPv6 теперь сохраняется, а публичный IPv6 и DNS по IPv6 надёжно блокируются; исправлен запуск TUN на ПК с отключённым IPv6 на сетевом адаптере."
-      ],
-      "kind": "windows",
-      "platform": "windows",
-      "titleEn": "Windows",
-      "titleRu": "Windows"
     }
   ],
   "forceUpdate": false,
   "linux": {
     "appimage": {
-      "sha256": "af4e8a1e167934d7c29d684c31cac2481d7fdde93fd84b3ae3353e4e254875bb",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-x86_64.AppImage"
+      "sha256": "ce8f1a1857926eaa3fbaaf5bbc5517a65a99ad1862e3c3c01544b505d96e0ae6",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/Quattro-0.37.1-x86_64.AppImage"
     },
     "arch": {
-      "sha256": "bac5c546de4720f4ea95d3191fb0d67dbdbb3b1327b24c985c988c77b1279812",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/quattro-vpn-0.37.0-1-x86_64.pkg.tar.zst"
+      "sha256": "a6a3de03848ec5ee3b53e12d83264efc0c69e8fc35dca89fc6fc7bfee9acc6c4",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/quattro-vpn-0.37.1-1-x86_64.pkg.tar.zst"
     },
     "deb": {
-      "sha256": "22c3eb0e0778ae8399b52115db5f54ff995a20462398a584506457473c3c8d06",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/quattro-vpn_0.37.0_amd64.deb"
+      "sha256": "1ab7643f15a5c065a24fa98bb4d6414cead36633993399dcf6f6059badf40d89",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/quattro-vpn_0.37.1_amd64.deb"
     },
     "rpm": {
-      "sha256": "cb6d2c9efe72706de0a0d62891ed7bc9d409253c2b77edb79ec32fa6ff9b86ac",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/quattro-vpn-0.37.0-1.x86_64.rpm"
+      "sha256": "32e83323ceb226a45c400511c779dbf447647b3ec4fcd0ccf6ca4ff67ea6589b",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/quattro-vpn-0.37.1-1.x86_64.rpm"
     },
     "tarball": {
-      "sha256": "65012ca08e0acab98d9ecf56d05dd43220745c5534a20d1d898dfc1cd4879b67",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/quattro-vpn-0.37.0-linux-x86_64.tar.gz"
+      "sha256": "d660a43fd48cc5eee3646c2cb8142803694cc5f8007cf5f342e0e6198929e207",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/quattro-vpn-0.37.1-linux-x86_64.tar.gz"
     }
   },
   "macos": {
     "dmg": {
-      "sha256": "f43d8e98c1500a172b1203c036e39e3f35a2aaccff8d6eaab9524811ed0eda8b",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-macOS.dmg"
+      "sha256": "a710ab7d4aefacab168c31ef27972d7d553ac88d3fbf030482760c94c30206cd",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/Quattro-0.37.1-macOS.dmg"
     },
     "pkg": {
-      "sha256": "ffba4620c4192f0d91af5cf57fab1170b97982571e708c934ed5c6200fb49840",
-      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-macOS.pkg"
+      "sha256": "ff22898c7eee1bb238c4fd93f48544bf5552f3a3c072858cb6418515c4804112",
+      "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/Quattro-0.37.1-macOS.pkg"
     }
   },
-  "releaseNotes": "Quattro VPN 0.37.0:\n• Цепочки прокси (Multihop) — теперь можно собирать свои цепочки из входного и выходного серверов (например, LTE-вход -> нужная зарубежная страна). Цепочки отображаются в списке как обычные локации с двойным флагом и кнопкой редактирования: их можно пинговать, перетаскивать, добавлять в Избранное, свои папки и выбирать в селекторах прокси.\n• Выделенные LTE-входы для цепочек — при выборе входа доступны прямые LTE-узлы без лишнего промежуточного выхода, с пометками «Безлимит», коэффициентами (0.1X / 0.5X / 1X), метками протоколов и Авто-выбором LTE.\n• Настройка карточки изменений серверов — убран лишний список локаций из окна «Подписка обновлена», а в «Истории изменений серверов» появился переключатель, позволяющий полностью отключить баннер новых локаций в списке (синхронизируется с пультом ТВ и бэкапом).\n• Сквозной пинг цепочек и стабильные LTE-замеры — замер показывает реальную задержку через оба сервера (при включённом и выключенном VPN) без двойного подсчёта трафика, а также исправлены пропуски пинга на dual-stack (IPv4/IPv6) локациях.\n• Метки протоколов и плавный выбор локаций — протоколы VLESS / gRPC / XHTTP и пометка «Безлимит» вынесены в аккуратные теги под названием; экраны выбора локаций для цепочек и селекторов получили фон активной темы и плавную прокрутку в стиле «Жидкое стекло».\n• Резервный зашифрованный DNS и разделители подписки — встроенные DNS-пресеты (включая Quad9 с фильтрацией угроз) автоматически используют резервный зашифрованный сервер; заголовки разделов подписки больше не обрезаются и не попадают в выбор сервера, поиск и Автовыбор.\n• Android — исправлены тёмные контуры и артефакты мягких свечений на Huawei / Impeller, обрезание активного узла в компактном виджете и отображение пинга Авто-селектора.\n• Windows — при выключенном IPv6 в VPN доступ к локальной сети по IPv6 теперь сохраняется, а публичный IPv6 и DNS по IPv6 надёжно блокируются; исправлен запуск TUN на ПК с отключённым IPv6 на сетевом адаптере.",
-  "releaseNotesEn": "Quattro VPN 0.37.0:\n• Proxy Chains (Multihop): build and save custom entry -> exit chains (for example, an LTE entry node leading to any destination country). Saved chains behave like regular locations with a dual flag and an edit button — ping, reorder, favorite, add to custom folders, or assign to Proxy Selectors.\n• Direct LTE entries for chains: entry selection offers dedicated single-hop LTE nodes without extra intermediate hops, keeping Unlimited badges, traffic multipliers (0.1X / 0.5X / 1X), protocol tags, and LTE Auto.\n• Server changes banner toggle: removed the duplicate location list from the \"Subscription updated\" dialog and added a toggle in Server Changes History to hide the changes banner in the server list completely (synced with Android TV Remote and settings backups).\n• End-to-end chain ping & reliable LTE probes: chain pings measure true latency across both hops (connected or disconnected) without double-counting traffic, and dual-stack (IPv4/IPv6) probes now retry cleanly instead of intermittently failing.\n• Protocol tags & smooth location pickers: VLESS / gRPC / XHTTP tags and Unlimited labels appear cleanly below the title; chain and selector pickers render the active theme background and smooth cached Liquid Glass scrolling.\n• Encrypted fallback DNS & section dividers: built-in public DNS presets (including Quad9 with threat filtering preserved) automatically fail over to a secondary encrypted server; subscription dividers no longer truncate unevenly and stay excluded from selection, search, and Auto.\n• Android: fixed dark glow outline artifacts on Huawei / Impeller, compact tall widget truncation, and Auto-selector active ping display.\n• Windows: local IPv6 LAN access now stays open when VPN IPv6 is disabled while public IPv6 and IPv6 DNS stay blocked via WFP; fixed TUN startup on IPv6-disabled adapters.",
-  "signature": "P/+O6el5o/ATLA+xq8xWLWAuEdzkOKmQs1JCCvpuIVix370uXDwh193Fw59sKiLG028h/1HbPqM2am+Vk/ywAg==",
+  "releaseNotes": "Quattro VPN 0.37.1:\n• Локальный HTTP API (127.0.0.1) — опциональный интерфейс управления для скриптов, виджетов и AI-агентов (выключен по умолчанию). Поддерживает статус, список серверов и цепочек, пинг, подключение и отключение, смену режимов и селекторов с авторизацией по Bearer-токену.\n• Удобный адрес quattro.local для LAN Proxy — при раздаче VPN по локальной сети приложение публикует mDNS-имя quattro.local на Android, Windows, Linux и macOS: подключайте другие устройства по постоянному адресу quattro.local:порт.\n• macOS — режим работы из строки меню (Menu Bar) без значка в Dock: по клику на Q открывается компактное живое мини-окно (popover), а по правому клику — быстрое меню. Добавлена опциональная настройка «Скорость в строке меню» рядом с иконкой Q.\n• Защита и стабильность подписок — добавлена криптографическая проверка подлинности подписки (Ed25519), улучшена обработка кэширования (304) и синхронизации метаданных.\n• Исправления «Жидкого стекла» — исправлено зависание таймера подключения при закрытии всплывающих панелей и устранён резкий скачок блика на границе карточки при движении пальца.",
+  "releaseNotesEn": "Quattro VPN 0.37.1:\n• Local HTTP API (127.0.0.1): opt-in loopback control interface for scripts, widgets, and AI agents (disabled by default). Supports status, servers and chains, ping, connect/disconnect, tunnel mode, and selector switching protected by a Bearer token.\n• quattro.local address for LAN Proxy: when sharing VPN over LAN, Quattro advertises the local mDNS name quattro.local across Android, Windows, Linux, and macOS so other devices can connect to quattro.local:port without tracking changing IP addresses.\n• macOS: Menu Bar mode lets Quattro run compactly from the top menu bar without taking Dock space, opening the live mini window (popover) under the Q icon with a right-click quick menu; plus an opt-in Speed in menu bar indicator next to Q.\n• Subscription authenticity & reliability: enforced cryptographic Ed25519 subscription verification and improved conditional caching (304) and metadata reconciliation.\n• Liquid Glass fixes: fixed connection timer freeze on the Home screen across modal overlays and eliminated the sudden specular jump along card borders during touch drag.",
+  "signature": "dsUS2RriFry8UCvtgNyos82DS6WcOCZgcCc645GW0Vfe0YSxITcVvhCwpNyZglH3rCObULj6oEvYn6xBpdbpCg==",
   "signatureAlg": "ed25519",
-  "version": "0.37.0",
+  "version": "0.37.1",
   "windows": {
-    "sha256": "6a6b32ed805869422c085475482ac5a5a1cae03a46436b114b254d87d8b9730e",
-    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.0/Quattro-0.37.0-Setup.exe"
+    "sha256": "d7085d42268633b2a719761677c556fb6041c14bfebcba4edf856a14eae623e7",
+    "url": "https://github.com/QuattroApps/QuattroApp/releases/download/v0.37.1/Quattro-0.37.1-Setup.exe"
   }
 }
